@@ -13,16 +13,16 @@
   </script>
   <title>morfo — Diseño web con criterio</title>
   <meta name="description" content="morfo es un estudio de diseño web con base en Costa Rica. Creamos sitios que posicionan, convierten y dejan huella — diseño, desarrollo y SEO.">
-  <link rel="canonical" href="https://morfo.cr/">
+  <link rel="canonical" href="https://www.morfo.dev/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://morfo.cr/">
+  <meta property="og:url" content="https://www.morfo.dev/">
   <meta property="og:title" content="morfo — Diseño web con criterio">
   <meta property="og:description" content="morfo es un estudio de diseño web con base en Costa Rica. Creamos sitios que posicionan, convierten y dejan huella — diseño, desarrollo y SEO.">
-  <meta property="og:image" content="https://morfo.cr/assets/images/og/morfo.png">
+  <meta property="og:image" content="https://www.morfo.dev/assets/images/og/morfo.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="morfo — Diseño web con criterio">
   <meta name="twitter:description" content="morfo es un estudio de diseño web con base en Costa Rica. Creamos sitios que posicionan, convierten y dejan huella — diseño, desarrollo y SEO.">
-  <meta name="twitter:image" content="https://morfo.cr/assets/images/og/morfo.png">
+  <meta name="twitter:image" content="https://www.morfo.dev/assets/images/og/morfo.png">
   <meta name="theme-color" content="#F4F3EF">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon.png">
@@ -33,7 +33,7 @@
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Proyectos de morfo",
-    "url": "https://morfo.cr/#work",
+    "url": "https://www.morfo.dev/#work",
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": [
@@ -41,19 +41,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Blue Zones Nicoya",
-          "url": "https://morfo.cr/blue-zones"
+          "url": "https://www.morfo.dev/blue-zones"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Nantipa",
-          "url": "https://morfo.cr/nantipa"
+          "url": "https://www.morfo.dev/nantipa"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "VRTX Legal",
-          "url": "https://morfo.cr/vrtx"
+          "url": "https://www.morfo.dev/vrtx"
         }
       ]
     }
@@ -543,7 +543,7 @@
         <a href="mailto:hola@morfo.dev" class="contact-mail">hola@morfo.dev</a>
       </div>
       <form class="form rv d2" id="form" method="POST" action="https://formspree.io/f/xlgyqeal">
-        <input type="hidden" name="_subject" value="Nuevo mensaje desde morfo.cr">
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde morfo.dev">
         <div class="fg"><input type="text" id="fn" name="nombre" placeholder=" " autocomplete="name" required><label for="fn" data-i18n="home.name">Nombre</label></div>
         <div class="fg"><input type="email" id="fe" name="_replyto" placeholder=" " autocomplete="email" required><label for="fe" data-i18n="home.email">Correo electrónico</label></div>
         <div class="fg"><input type="text" id="fp" name="tipo_proyecto" placeholder=" " autocomplete="off"><label for="fp" data-i18n="home.projectType">Tipo de proyecto</label></div>
@@ -697,7 +697,7 @@
     btn.disabled=true; txt.textContent=tr('form.sending');
     const endpoint=form.getAttribute('action');
     if(!endpoint){
-      const subject=encodeURIComponent('Nuevo mensaje desde morfo.cr');
+      const subject=encodeURIComponent('Nuevo mensaje desde morfo.dev');
       const body=encodeURIComponent(`Nombre: ${fn.value.trim()}\nCorreo: ${fe.value.trim()}\nTipo de proyecto: ${document.getElementById('fp').value.trim()}\n\n${fm.value.trim()}`);
       window.location.href=`mailto:hola@morfo.dev?subject=${subject}&body=${body}`;
       status.textContent=tr('form.mailOpened');
