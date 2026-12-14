@@ -71,7 +71,7 @@
     .back:hover { opacity:.55; }
     .back:focus-visible { outline:2px solid var(--fg); outline-offset:4px; }
     .lang-switch { position:fixed; top:28px; right:52px; display:flex; align-items:center; gap:7px; }
-    .lang-btn { border:0; padding:2px 0; background:none; color:var(--fg); font:inherit; font-size:12px; letter-spacing:.06em; cursor:pointer; opacity:.35; transition:opacity .25s; }
+    .lang-btn { text-decoration:none; border:0; padding:2px 0; background:none; color:var(--fg); font:inherit; font-size:12px; letter-spacing:.06em; cursor:pointer; opacity:.35; transition:opacity .25s; }
     .lang-btn:hover,.lang-btn.active { opacity:1; }
     .lang-btn:focus-visible { outline:2px solid var(--fg); outline-offset:3px; }
     .lang-separator { color:var(--fg); font-size:12px; opacity:.3; }
@@ -80,10 +80,10 @@
 </head>
 <body data-page="404">
   <div class="lang-switch" role="group" aria-label="Language / Idioma">
-    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-    <span class="lang-separator" aria-hidden="true">|</span>
-    <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
-  </div>
+        <a class="lang-btn" href="/en" hreflang="en" lang="en">EN</a>
+        <span class="lang-separator" aria-hidden="true">|</span>
+        <a class="lang-btn active" href="/" hreflang="es-CR" lang="es" aria-current="page">ES</a>
+      </div>
   <a href="/" class="logo-link" aria-label="morfo — inicio" data-i18n-aria-label="404.homeLabel">
     <span class="logo">morfo</span>
   </a>

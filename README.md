@@ -8,8 +8,22 @@ Sitio del estudio de diseño web **morfo** — dos hermanos, Costa Rica.
 - `nantipa/index.html` — proyecto Nantipa
 - `404.html` — página de error
 
+## Build (español + inglés)
+Las páginas en español son la fuente. Después de editarlas corré:
+
+```bash
+node scripts/build.mjs
+```
+
+El script (sin dependencias) reescribe el bloque `<!-- build:head -->` de cada
+página (title, description, canonical, hreflang, Open Graph, JSON-LD), genera la
+versión en inglés en `/en/...` con los textos de `scripts/strings.mjs` y regenera
+`sitemap.xml`. Los archivos generados se commitean: Vercel sirve HTML estático
+sin paso de build. Los datos del estudio y el registro de páginas viven en
+`scripts/site.mjs`.
+
 ## Cómo verlo localmente
-Es HTML/CSS/JS estático, sin build. Levantá un servidor simple desde esta carpeta:
+Es HTML/CSS/JS estático. Levantá un servidor simple desde esta carpeta:
 
 ```bash
 python3 -m http.server 4242

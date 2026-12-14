@@ -1,19 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.morfo.dev/</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/"/>
   </url>
   <url>
     <loc>https://www.morfo.dev/blue-zones</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/blue-zones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/blue-zones"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/blue-zones"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/blue-zones</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/blue-zones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/blue-zones"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/blue-zones"/>
   </url>
   <url>
     <loc>https://www.morfo.dev/nantipa</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/nantipa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/nantipa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/nantipa"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/nantipa</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/nantipa"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/nantipa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/nantipa"/>
   </url>
   <url>
     <loc>https://www.morfo.dev/vrtx</loc>
     <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/vrtx"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/vrtx"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/vrtx"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/vrtx</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/vrtx"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/vrtx"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/vrtx"/>
   </url>
 </urlset>

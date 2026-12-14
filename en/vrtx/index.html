@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X02JHQ15D1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X02JHQ15D1');
+  </script>
+  <!-- build:head -->
+  <title>VRTX Legal — Web project by morfo</title>
+  <meta name="description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.">
+  <link rel="canonical" href="https://www.morfo.dev/en/vrtx">
+  <link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/vrtx">
+  <link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/vrtx">
+  <link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/vrtx">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="morfo">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_CR">
+  <meta property="og:url" content="https://www.morfo.dev/en/vrtx">
+  <meta property="og:title" content="VRTX Legal — Web project by morfo">
+  <meta property="og:description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.">
+  <meta property="og:image" content="https://www.morfo.dev/assets/images/og/vrtx-legal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VRTX Legal — Web project by morfo">
+  <meta name="twitter:description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.">
+  <meta name="twitter:image" content="https://www.morfo.dev/assets/images/og/vrtx-legal.jpg">
+  <!-- /build:head -->
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "VRTX Legal",
+    "headline": "VRTX Legal — Proyecto web de portafolio por morfo",
+    "description": "Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.",
+    "url": "https://www.morfo.dev/vrtx",
+    "image": "https://www.morfo.dev/assets/images/og/vrtx-legal.jpg",
+    "dateCreated": "2026",
+    "creator": {
+      "@type": "Organization",
+      "name": "morfo",
+      "url": "https://www.morfo.dev/"
+    },
+    "about": {
+      "@type": "Organization",
+      "name": "VRTX Legal",
+      "url": "https://vrtxlegal.com/"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.morfo.dev/vrtx"
+    }
+  }
+  </script>
+  <link rel="preload" href="/assets/fonts/general-sans/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/general-sans/css/general-sans.css">
+  <noscript><style>
+    .hero-title .word { transform:none !important; }
+    .rv { opacity:1 !important; transform:none !important; }
+  </style></noscript>
+  <style>
+    :root {
+      --bg: #F4F3EF;
+      --fg: #0C0C0C;
+      --dark: #080C0A;
+      --cream: #F4F3EF;
+      --gold: #E8572A;
+      --muted-d: rgba(244,243,239,.45);
+      --border-d: rgba(244,243,239,.1);
+      --font: 'GeneralSans-Variable','GeneralSans-Regular',sans-serif;
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--dark); color:var(--cream); font-family:var(--font); overflow-x:hidden; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior:auto; }
+      *, *::before, *::after { animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; }
+    }
+    :focus-visible { outline:2px solid var(--cream); outline-offset:3px; }
+
+    /* CURSOR (only with JS running + a fine pointer; hidden until first move) */
+    #cur, #cur-ring { display:none; opacity:0; }
+    @media (pointer: fine) {
+      .js body, .js body * { cursor:none; }
+      .js #cur, .js #cur-ring { display:block; }
+      .cursor-on #cur, .cursor-on #cur-ring { opacity:1; }
+    }
+    #cur { position:fixed; width:8px; height:8px; background:#fff; border-radius:50%; pointer-events:none; z-index:9999; transform:translate(-50%,-50%); transition:width .2s,height .2s; mix-blend-mode:difference; }
+    #cur-ring { position:fixed; width:36px; height:36px; border:1px solid #fff; border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); transition:width .35s,height .35s; mix-blend-mode:difference; }
+    .cg #cur { width:14px; height:14px; }
+    .cg #cur-ring { width:56px; height:56px; }
+
+    /* NAV */
+    nav {
+      position:fixed; top:0; left:0; right:0; z-index:100;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:28px 52px;
+      transition:padding .4s, background .4s;
+    }
+    nav.scrolled {
+      padding:16px 52px;
+      background:rgba(8,12,10,.85);
+      -webkit-backdrop-filter:blur(20px);
+      backdrop-filter:blur(20px);
+      border-bottom:1px solid var(--border-d);
+    }
+    nav > a:first-child { color:inherit; text-decoration:none; }
+    .nav-logo {
+      display:inline-block; width:auto; opacity:.9; color:var(--cream);
+      font-family:var(--font); font-size:22px; font-weight:500; line-height:1; letter-spacing:-.04em;
+    }
+    .nav-back { font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted-d); text-decoration:none; display:flex; align-items:center; gap:10px; transition:color .3s; }
+    .nav-back:hover { color:var(--cream); }
+    .back-line { width:24px; height:1px; background:currentColor; transition:width .3s; }
+    .nav-back:hover .back-line { width:36px; }
+    .nav-actions { display:flex; align-items:center; gap:28px; }
+    .lang-switch { display:flex; align-items:center; gap:7px; }
+    .lang-btn { text-decoration:none; border:0; padding:2px 0; background:none; color:var(--cream); font:inherit; font-size:12px; letter-spacing:.06em; cursor:pointer; opacity:.35; transition:opacity .25s; }
+    .lang-btn:hover,.lang-btn.active { opacity:1; }
+    .lang-btn:focus-visible { outline:2px solid var(--cream); outline-offset:3px; }
+    .lang-separator { color:var(--cream); font-size:12px; opacity:.3; }
+
+    /* HERO — horizontal screenshot gallery + gradient + title */
+    .hero { position:relative; height:100vh; height:100svh; overflow:hidden; background:var(--dark); }
+    .hmq {
+      position:absolute; inset:0; z-index:0;
+      display:flex; flex-direction:column; justify-content:center;
+      gap:clamp(16px,2.6vh,32px);
+      will-change:transform,opacity;
+    }
+    .hmq-row { --g:clamp(16px,1.6vw,28px); display:flex; gap:var(--g); width:max-content; will-change:transform; }
+    .hmq-row.left  { animation:hmqLeft  var(--spd,64s) linear infinite; }
+    .hmq-row.right { animation:hmqRight var(--spd,64s) linear infinite; }
+    .hmq-row img {
+      height:clamp(200px,40vh,400px); width:auto; display:block;
+      border-radius:12px; box-shadow:0 24px 50px rgba(0,0,0,.45);
+      border:1px solid rgba(255,255,255,.06);
+    }
+    /* loop period is half the row plus half a gap, so the restart is seamless */
+    @keyframes hmqLeft  { from{ transform:translateX(0); } to{ transform:translateX(calc(-50% - var(--g)/2)); } }
+    @keyframes hmqRight { from{ transform:translateX(calc(-50% - var(--g)/2)); } to{ transform:translateX(0); } }
+    .hero:hover .hmq-row { animation-play-state:paused; }
+    /* gradient overlay */
+    .hero-grad {
+      position:absolute; inset:0; z-index:2; pointer-events:none;
+      background:
+        linear-gradient(100deg, rgba(8,12,10,.97) 0%, rgba(8,12,10,.8) 30%, rgba(8,12,10,.36) 56%, rgba(8,12,10,0) 84%),
+        linear-gradient(to top, rgba(8,12,10,.72), rgba(8,12,10,0) 46%);
+    }
+    /* title left */
+    .hero-content {
+      position:absolute; z-index:3;
+      left:clamp(24px,4vw,64px); bottom:clamp(52px,9vh,96px);
+      max-width:min(66%,820px);
+    }
+    .hero-eyebrow { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:22px; display:flex; align-items:center; gap:12px; }
+    .eyebrow-line { width:28px; height:1px; background:var(--gold); }
+    .hero-title { font-size:clamp(56px,11vw,168px); font-weight:500; line-height:.9; letter-spacing:-.035em; color:var(--cream); }
+    .hero-title .line { display:block; overflow:hidden; }
+    .hero-title .word { display:inline-block; transform:translateY(108%); transition:transform 1s cubic-bezier(.16,1,.3,1); }
+    .hero-title .word.up { transform:translateY(0); }
+    .hero-foot { margin-top:36px; display:flex; align-items:center; gap:24px; flex-wrap:wrap; }
+    .hero-tags { display:flex; flex-wrap:wrap; gap:8px; }
+    .hero-tag { font-size:11px; letter-spacing:.07em; text-transform:uppercase; border:1px solid rgba(244,243,239,.24); color:var(--muted-d); padding:5px 13px; }
+    .hero-year { font-size:13px; letter-spacing:.06em; color:var(--muted-d); }
+
+    /* INFO */
+    .info { padding:80px 52px 100px; border-top:1px solid var(--border-d); }
+    .info-grid { display:grid; grid-template-columns:1fr 340px; gap:80px; align-items:start; margin-top:64px; }
+    .info-label { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:28px; }
+    .info-desc { font-size:clamp(18px,2vw,26px); font-weight:400; line-height:1.55; letter-spacing:-.01em; color:var(--cream); }
+    .info-desc p+p { margin-top:24px; }
+    .info-meta { display:flex; flex-direction:column; gap:0; border-left:1px solid var(--border-d); padding-left:40px; }
+    .meta-row { padding:20px 0; border-bottom:1px solid var(--border-d); }
+    .meta-row:first-child { padding-top:0; }
+    .meta-key { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted-d); margin-bottom:6px; }
+    .meta-val { font-size:15px; color:var(--cream); }
+    .meta-val.gold { color:var(--gold); }
+    .external-link { display:inline-flex; align-items:center; gap:.4em; text-decoration:none; position:relative; }
+    .external-arrow {
+      display:inline-block; width:.7em; height:.7em; position:relative; flex:0 0 auto;
+    }
+    .external-arrow::before {
+      content:''; position:absolute; left:.02em; top:.52em; width:.82em; height:1px;
+      background:currentColor; transform:rotate(-45deg); transform-origin:left center;
+    }
+    .external-arrow::after {
+      content:''; position:absolute; right:0; top:0; width:.44em; height:.44em;
+      border-top:1px solid currentColor; border-right:1px solid currentColor;
+    }
+
+    /* CTA — visit live site */
+    .cta {
+      padding:clamp(90px,16vh,180px) 52px;
+      border-top:1px solid var(--border-d);
+      text-align:center; background:var(--dark);
+    }
+    .cta-label { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:34px; }
+    .cta-title {
+      display:inline-flex; align-items:center; flex-wrap:wrap; justify-content:center;
+      gap:.22em; text-decoration:none;
+      font-size:clamp(44px,8vw,128px); font-weight:500; line-height:.95; letter-spacing:-.04em;
+      color:var(--cream);
+    }
+    .cta-word { transition:opacity .3s; }
+    .cta-arrow {
+      display:inline-block; margin-left:.06em; font-weight:400; color:var(--gold);
+      transition:transform .45s cubic-bezier(.16,1,.3,1);
+    }
+    .cta-title:hover .cta-arrow { transform:translateX(14px); }
+    .cta-title:hover .cta-word { opacity:.55; }
+    .cta-sub { margin:38px auto 0; max-width:520px; font-size:clamp(15px,1.5vw,18px); line-height:1.5; color:var(--muted-d); }
+
+    /* NEXT PROJECT */
+    .next-project {
+      display:block; text-decoration:none;
+      padding:80px 52px;
+      border-top:1px solid var(--border-d);
+      display:flex; align-items:center; justify-content:space-between;
+      transition:background .4s;
+    }
+    .next-project:hover { background:rgba(244,243,239,.03); }
+    .next-label { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted-d); margin-bottom:12px; }
+    .next-name { font-size:clamp(32px,5vw,80px); font-weight:500; letter-spacing:-.03em; line-height:.95; color:var(--cream); }
+    .next-arrow { font-size:clamp(40px,5vw,80px); font-weight:300; color:var(--muted-d); transition:transform .4s, color .3s; flex-shrink:0; }
+    .next-project:hover .next-arrow { transform:translateX(12px); color:var(--cream); }
+
+    /* FOOTER */
+    footer { padding:44px 52px; border-top:1px solid var(--border-d); display:flex; justify-content:space-between; align-items:center; gap:24px; }
+    .foot-logo {
+      width:auto; flex-shrink:0; color:var(--cream);
+      font-family:var(--font); font-size:18px; font-weight:500; line-height:1; letter-spacing:-.04em;
+    }
+    .foot-links { display:flex; gap:28px; list-style:none; }
+    .foot-links a,.foot-links button { font:inherit; font-size:13px; color:var(--muted-d); text-decoration:none; transition:color .3s; background:none; border:0; padding:0; }
+    .foot-links a:hover,.foot-links button:hover { color:var(--cream); }
+    .foot-links button:disabled { opacity:1; }
+    .foot-copy { font-size:13px; color:var(--muted-d); }
+
+    /* REVEAL */
+    .rv { opacity:0; transform:translateY(28px); transition:opacity .85s ease, transform .85s cubic-bezier(.16,1,.3,1); }
+    .rv.in { opacity:1; transform:translateY(0); }
+    .rv.d1 { transition-delay:.12s; }
+    .rv.d2 { transition-delay:.24s; }
+    .rv.d3 { transition-delay:.36s; }
+
+    @media (max-width:768px) {
+      nav { padding:20px 24px; } nav.scrolled { padding:14px 24px; }
+      .nav-actions { gap:16px; }
+      .nav-back .back-line { display:none; }
+      .info { padding:64px 24px 80px; }
+      .info-grid { grid-template-columns:1fr; gap:52px; }
+      .info-meta { border-left:none; border-top:1px solid var(--border-d); padding-left:0; padding-top:40px; }
+      .next-project { padding:60px 24px; }
+      footer { flex-direction:column; text-align:center; gap:20px; padding:40px 24px; }
+    }
+  </style>
+</head>
+<body data-page="vrtx">
+
+  <div id="cur"></div>
+  <div id="cur-ring"></div>
+
+  <nav id="nav">
+    <a href="/en" aria-label="morfo">
+      <span class="nav-logo">morfo</span>
+    </a>
+    <div class="nav-actions">
+      <a href="/en#work" class="nav-back">
+        <span class="back-line"></span><span data-i18n="nav.projects">Projects</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language / Idioma">
+        <a class="lang-btn active" href="/en/vrtx" hreflang="en" lang="en" aria-current="page">EN</a>
+        <span class="lang-separator" aria-hidden="true">|</span>
+        <a class="lang-btn" href="/vrtx" hreflang="es-CR" lang="es">ES</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- horizontal screenshot rows (auto-scroll) -->
+    <div class="hmq">
+      <div class="hmq-row left" style="--spd:66s">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="VRTX Legal — Home" width="1374" height="868" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="VRTX Legal — Practices" width="1374" height="868" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="VRTX Legal — Leadership" width="1374" height="868" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <!-- duplicate for seamless loop -->
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+      </div>
+      <div class="hmq-row right" style="--spd:78s">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <!-- duplicate for seamless loop -->
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v5.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v1.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+        <img src="/assets/images/projects/vrtx/screens/v3.jpg" alt="" aria-hidden="true" width="1374" height="868" loading="lazy" decoding="async">
+      </div>
+    </div>
+
+    <!-- gradient overlay -->
+    <div class="hero-grad"></div>
+
+    <!-- title left -->
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="eyebrow-line"></span><span data-i18n="common.project">Project</span> 03</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="word">VRTX</span></span>
+        <span class="line"><span class="word">Legal</span></span>
+      </h1>
+      <div class="hero-foot">
+        <div class="hero-tags">
+          <span class="hero-tag" data-i18n="common.brandIdentity">Brand Identity</span>
+          <span class="hero-tag" data-i18n="common.webDesign">Web Design</span>
+          <span class="hero-tag">UX / UI</span>
+          <span class="hero-tag" data-i18n="common.development">Development</span>
+        </div>
+        <span class="hero-year">2026</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT INFO -->
+  <section class="info">
+    <p class="info-label rv" data-i18n="common.aboutProject">About the project</p>
+    <div class="info-grid">
+      <div class="info-desc rv d1">
+        <p data-i18n="vrtx.p1">VRTX Legal is a boutique law firm in Escazú led by Eduardo Zúñiga, former managing partner of Dentons Costa Rica. It advises on mergers and acquisitions, real estate development, and corporate and foreign investment.</p>
+        <p data-i18n="vrtx.p2">We built the brand from scratch — logo, brandbook, and stationery — along with a bilingual (ES/EN) website and an Insights blog where the firm shares its thinking. The challenge was to convey the strength of an international firm with the closeness of a boutique practice.</p>
+        <p data-i18n="vrtx.p3">The site alternates dark and light sections, uses an orange accent to guide the eye, and opens with an animated “V” that acts as the brand’s visual signature.</p>
+      </div>
+      <div class="info-meta rv d2">
+        <div class="meta-row">
+          <p class="meta-key" data-i18n="common.client">Client</p>
+          <p class="meta-val">VRTX Legal</p>
+        </div>
+        <div class="meta-row">
+          <p class="meta-key" data-i18n="common.year">Year</p>
+          <p class="meta-val">2026</p>
+        </div>
+        <div class="meta-row">
+          <p class="meta-key" data-i18n="common.services">Services</p>
+          <p class="meta-val"><span data-i18n="common.brandIdentity">Brand Identity</span><br><span data-i18n="common.webDesign">Web Design</span><br>UX / UI<br><span data-i18n="common.frontend">Frontend Development</span></p>
+        </div>
+        <div class="meta-row">
+          <p class="meta-key" data-i18n="common.website">Website</p>
+          <a href="https://vrtxlegal.com/" target="_blank" rel="noopener noreferrer" class="meta-val gold external-link">vrtxlegal.com <span class="external-arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA — visit the live site -->
+  <section class="cta rv">
+    <p class="cta-label" data-i18n="common.liveSite">The live website</p>
+    <a href="https://vrtxlegal.com/" class="cta-title" target="_blank" rel="noopener noreferrer">
+      <span class="cta-word" data-i18n="common.visit">Visit</span>
+      <span class="cta-word">vrtxlegal.com</span>
+      <span class="cta-arrow" aria-hidden="true">→</span>
+    </a>
+    <p class="cta-sub" data-i18n="vrtx.ctaSub">Explore the full site — the practice areas, the firm’s approach, and its Insights.</p>
+  </section>
+
+  <!-- NEXT PROJECT -->
+  <a href="/en/blue-zones" class="next-project">
+    <div>
+      <p class="next-label" data-i18n="common.nextProject">Next project</p>
+      <h2 class="next-name">Blue Zones<br>Nicoya</h2>
+    </div>
+    <span class="next-arrow">→</span>
+  </a>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="foot-logo" aria-hidden="true">morfo</span>
+    <ul class="foot-links">
+      <li><a href="https://www.instagram.com/morfo.web?utm_source=ig_web_button_share_sheet&amp;igsi=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+    </ul>
+    <p class="foot-copy">© <span data-current-year>2026</span> morfo. <span data-i18n="common.rights">All rights reserved.</span></p>
+  </footer>
+
+  <script src="/assets/i18n.js"></script>
+  <script>
+  document.documentElement.classList.add('js');
+  const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll('[data-current-year]').forEach(el=>{
+    el.textContent=new Date().getFullYear();
+  });
+
+  /* CURSOR (shown after the first real mouse move) */
+  const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{ mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; });
+  document.addEventListener('mousemove',e=>{
+    rx=e.clientX; ry=e.clientY;
+    document.documentElement.classList.add('cursor-on');
+  },{once:true});
+  (function tick(){
+    const f=reducedMotion.matches?1:.1;
+    rx+=(mx-rx)*f; ry+=(my-ry)*f;
+    ring.style.left=rx+'px'; ring.style.top=ry+'px';
+    requestAnimationFrame(tick);
+  })();
+  document.querySelectorAll('a,button').forEach(el=>{
+    el.addEventListener('mouseenter',()=>document.body.classList.add('cg'));
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('cg'));
+  });
+
+  /* NAV */
+  const nav=document.getElementById('nav');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>60),{passive:true});
+
+  /* HERO WORDS — wait for the fonts (capped at 1.2s), not the full page load */
+  Promise.race([
+    'fonts' in document ? document.fonts.ready : Promise.resolve(),
+    new Promise(r=>setTimeout(r,1200))
+  ]).then(()=>{
+    document.querySelectorAll('.hero-title .word').forEach((w,i)=>
+      setTimeout(()=>w.classList.add('up'),i*140+200));
+  });
+
+  /* SCROLL REVEAL */
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+  },{threshold:.08});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  /* HERO GALLERY — subtle parallax + scale on scroll (skipped under reduced motion) */
+  (function(){
+    const hero=document.querySelector('.hero');
+    const mq=hero&&hero.querySelector('.hmq');
+    if(!hero||!mq) return;
+    let ticking=false;
+    function update(){
+      if(reducedMotion.matches){ mq.style.transform=''; mq.style.opacity=''; return; }
+      const p=Math.max(0,Math.min(1, scrollY/innerHeight));
+      mq.style.transform=`translateY(${-p*50}px) scale(${1+p*.05})`;
+      mq.style.opacity=String(1-p*.3);
+    }
+    window.addEventListener('scroll',()=>{
+      if(!ticking){ requestAnimationFrame(()=>{ update(); ticking=false; }); ticking=true; }
+    },{passive:true});
+    update();
+  })();
+  </script>
+</body>
+</html>
