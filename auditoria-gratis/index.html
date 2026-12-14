@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X02JHQ15D1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X02JHQ15D1');
+  </script>
+  <title>Auditoría web gratis — morfo</title>
+  <meta name="description" content="Analizá gratis la velocidad, SEO, experiencia, seguridad y accesibilidad de tu sitio web con morfo.">
+  <link rel="canonical" href="https://morfo.dev/auditoria-gratis">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://morfo.dev/auditoria-gratis">
+  <meta property="og:title" content="Auditoría web gratis — morfo">
+  <meta property="og:description" content="Analizá gratis la velocidad, SEO, experiencia, seguridad y accesibilidad de tu sitio web con morfo.">
+  <meta property="og:image" content="https://morfo.dev/assets/images/og/morfo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/general-sans/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/general-sans/css/general-sans.css">
+  <link rel="stylesheet" href="/assets/audit.css">
+</head>
+<body>
+  <div id="cur"></div>
+  <div id="cur-ring"></div>
+
+  <header class="audit-nav" id="nav">
+    <a href="/" class="brand" aria-label="morfo — inicio">morfo</a>
+    <div class="nav-right">
+      <a href="/" class="back-link"><span class="back-line"></span><span data-copy="back">Volver</span></a>
+      <div class="lang-switch" role="group" aria-label="Language / Idioma">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <span class="lang-separator" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="audit-stage landing-stage is-active" id="landing" aria-labelledby="landingTitle">
+      <div class="orb-field" aria-hidden="true">
+        <span class="orb orb-a"></span>
+        <span class="orb orb-b"></span>
+        <span class="orb orb-c"></span>
+      </div>
+      <div class="landing-inner">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-copy="eyebrow">Auditoría web gratis</span></p>
+        <h1 class="audit-title" id="landingTitle" data-copy-html="title">Tu sitio<br>bajo la lupa.</h1>
+        <div class="landing-bottom">
+          <p class="intro" data-copy="intro">Descubrí qué está funcionando, qué te está frenando y dónde están las oportunidades más claras de mejora.</p>
+          <form class="url-form lead-form" id="urlForm" novalidate>
+            <div class="field">
+              <label for="leadName" data-copy="nameLabel">Nombre</label>
+              <div class="underline-field"><input id="leadName" name="name" type="text" autocomplete="name" placeholder="Tu nombre" data-copy-placeholder="namePlaceholder" required></div>
+            </div>
+            <div class="field">
+              <label for="leadEmail" data-copy="emailLabel">Correo electrónico</label>
+              <div class="underline-field"><input id="leadEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="vos@empresa.com" data-copy-placeholder="emailPlaceholder" required></div>
+            </div>
+            <div class="field" id="siteField">
+              <label for="siteUrl" data-copy="urlLabel">Sitio web</label>
+              <div class="underline-field"><input id="siteUrl" name="url" type="text" inputmode="url" autocomplete="url" placeholder="tusitio.com" data-copy-placeholder="urlPlaceholder" required></div>
+            </div>
+            <label class="consent no-site"><input type="checkbox" id="noSite" name="noSite"><span data-copy="noSite">Todavía no tengo sitio web</span></label>
+            <label class="consent"><input type="checkbox" id="consent" required><span data-copy="consent">Acepto recibir mi reporte y que morfo me contacte sobre mi sitio.</span></label>
+            <button type="submit" class="form-submit" id="leadSubmit"><span id="submitLabel">Analizar mi sitio</span><span aria-hidden="true">→</span></button>
+            <p class="field-help" id="formHelp">Sin costo. Sin tarjeta. Resultados en aproximadamente un minuto.</p>
+            <p class="form-message" id="urlMessage" role="alert"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="audit-stage process-stage" id="analyzing" aria-labelledby="analyzingTitle" hidden>
+      <div class="stage-wrap narrow-wrap">
+        <div class="stage-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-copy="analysisEyebrow">Análisis en curso</span></p>
+          <h2 id="analyzingTitle" data-copy-html="analysisTitle">Estamos mirando<br>debajo del capó.</h2>
+          <p class="stage-sub" id="analyzingUrl"></p>
+        </div>
+        <ol class="checklist" id="checklist">
+          <li data-category="speed"><span class="row-no">01</span><span class="row-name" data-copy="catSpeed">Velocidad</span><span class="row-state" data-copy="waiting">En espera</span></li>
+          <li data-category="seo"><span class="row-no">02</span><span class="row-name" data-copy="catSeo">SEO técnico</span><span class="row-state" data-copy="waiting">En espera</span></li>
+          <li data-category="design"><span class="row-no">03</span><span class="row-name" data-copy="catDesign">Diseño &amp; UX</span><span class="row-state" data-copy="waiting">En espera</span></li>
+          <li data-category="security"><span class="row-no">04</span><span class="row-name" data-copy="catSecurity">Seguridad</span><span class="row-state" data-copy="waiting">En espera</span></li>
+          <li data-category="backend"><span class="row-no">05</span><span class="row-name" data-copy="catBackend">Backend &amp; infraestructura</span><span class="row-state" data-copy="waiting">En espera</span></li>
+          <li data-category="accessibility"><span class="row-no">06</span><span class="row-name" data-copy="catAccessibility">Accesibilidad</span><span class="row-state" data-copy="waiting">En espera</span></li>
+        </ol>
+        <p class="analysis-note" data-copy="analysisNote">PageSpeed analiza las versiones móvil y escritorio. Esto puede tomar hasta un minuto.</p>
+      </div>
+    </section>
+
+    <section class="audit-stage done-stage" id="noSiteDone" aria-labelledby="doneTitle" hidden>
+      <div class="stage-wrap done-wrap">
+        <div class="done-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-copy="doneEyebrow">Recibimos tus datos</span></p>
+          <h2 id="doneTitle" data-copy-html="doneTitle">Empecemos<br>desde cero.</h2>
+          <p id="doneText"></p>
+        </div>
+        <div class="locked-actions">
+          <a href="https://ig.me/m/morfo.web" target="_blank" rel="noopener noreferrer" class="action-link"><span data-copy="doneInstagram">Escribinos por Instagram</span><span>→</span></a>
+          <a href="/#work" class="action-link secondary"><span data-copy="doneWork">Ver nuestros proyectos</span><span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="audit-stage results-stage" id="results" aria-labelledby="resultsTitle" hidden>
+      <div class="stage-wrap">
+        <div class="results-head">
+          <div>
+            <p class="eyebrow light"><span class="eyebrow-line"></span><span data-copy="resultsEyebrow">Resultado general</span></p>
+            <h2 id="resultsTitle" data-copy-html="resultsTitle">Así está tu sitio<br>hoy.</h2>
+            <p class="results-url" id="resultsUrl"></p>
+          </div>
+          <div class="overall-score"><span id="overallScore">--</span><small>/ 100</small><p id="overallLabel"></p></div>
+        </div>
+        <div class="result-list" id="resultList"></div>
+
+        <div class="method-note">
+          <span class="row-no">*</span>
+          <p data-copy="methodNote">Diseño &amp; UX y Backend &amp; infraestructura usan una primera evaluación heurística. Requieren revisión humana para un diagnóstico completo.</p>
+        </div>
+
+        <section class="locked-detail">
+          <div class="locked-copy">
+            <p class="eyebrow light"><span class="eyebrow-line"></span><span data-copy="nextStep">Siguiente paso</span></p>
+            <h3 data-copy-html="lockedTitle">El puntaje dice qué.<br>Nosotros te ayudamos con el cómo.</h3>
+            <p data-copy="lockedText">Te mostramos las prioridades, el impacto de cada cambio y una ruta clara para mejorar.</p>
+          </div>
+          <div class="locked-actions">
+            <a href="https://ig.me/m/morfo.web" target="_blank" rel="noopener noreferrer" class="action-link" id="detailCta"><span data-copy="detailCta">Quiero el detalle</span><span>→</span></a>
+            <a href="/#contact" class="action-link secondary" id="newSiteCta"><span data-copy="newSiteCta">Necesito un sitio nuevo</span><span>→</span></a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="foot-logo">morfo</span>
+    <p>© <span id="year">2026</span> morfo. <span data-copy="rights">Todos los derechos reservados.</span></p>
+  </footer>
+
+  <script src="/assets/audit.js"></script>
+</body>
+</html>

@@ -11,6 +11,16 @@
       "source": "/nantipa.html",
       "destination": "/nantipa",
       "permanent": true
+    },
+    {
+      "source": "/vrtx.html",
+      "destination": "/vrtx",
+      "permanent": true
+    },
+    {
+      "source": "/free-audit",
+      "destination": "/auditoria-gratis?lang=en",
+      "permanent": false
     }
   ],
   "headers": [
@@ -30,5 +40,8 @@
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/audit.mjs": { "maxDuration": 60 }
+  }
 }

@@ -48,6 +48,12 @@
           "position": 2,
           "name": "Nantipa",
           "url": "https://morfo.cr/nantipa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "VRTX Legal",
+          "url": "https://morfo.cr/vrtx"
         }
       ]
     }
@@ -140,6 +146,9 @@
     .nav-links a { font-size:14px; letter-spacing:.02em; color:var(--fg); text-decoration:none; position:relative; }
     .nav-links a::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:var(--fg); transition:width .3s; }
     .nav-links a:hover::after { width:100%; }
+    .nav-links .nav-audit { padding:11px 17px; background:var(--fg); color:var(--bg); font-size:12px; letter-spacing:.07em; text-transform:uppercase; transition:background .3s,color .3s; }
+    .nav-links .nav-audit::after { display:none; }
+    .nav-links .nav-audit:hover { background:#2A2A2A; }
     .nav-actions { display:flex; align-items:center; gap:32px; }
     .lang-switch { display:flex; align-items:center; gap:7px; }
     .lang-btn { border:0; padding:2px 0; background:none; color:var(--fg); font:inherit; font-size:12px; letter-spacing:.06em; cursor:pointer; opacity:.35; transition:opacity .25s; }
@@ -336,6 +345,7 @@
       color:var(--fg); text-decoration:none; transition:opacity .3s;
     }
     .nav-mobile li a:hover { opacity:.45; }
+    .nav-mobile li .mobile-audit { display:inline-flex; padding:14px 22px; background:var(--fg); color:var(--bg); font-size:14px; letter-spacing:.08em; text-transform:uppercase; }
 
     /* ── MOBILE ──────────────────────────────────── */
     @media (max-width:768px) {
@@ -378,6 +388,7 @@
         <li><a href="#work" data-i18n="nav.projects">Proyectos</a></li>
         <li><a href="#about" data-i18n="nav.about">Nosotros</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+        <li><a href="/auditoria-gratis" class="nav-audit" data-i18n="nav.freeAudit">Auditoría gratis</a></li>
       </ul>
       <button class="nav-burger" aria-label="Abrir menú" data-i18n-aria-label="nav.openMenu" aria-expanded="false" aria-controls="navMobile">
         <span></span><span></span><span></span>
@@ -393,6 +404,7 @@
     <li><a href="#work" data-i18n="nav.projects">Proyectos</a></li>
     <li><a href="#about" data-i18n="nav.about">Nosotros</a></li>
     <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+    <li><a href="/auditoria-gratis" class="mobile-audit" data-i18n="nav.freeAudit">Auditoría gratis</a></li>
   </ul>
 
   <!-- HERO -->
@@ -442,7 +454,7 @@
     <div class="work-hd">
       <div class="sec-head rv">
         <h2 class="sec-title" data-i18n="nav.projects">Proyectos</h2>
-        <span class="sec-label" data-i18n="home.projectsCount">02 proyectos</span>
+        <span class="sec-label" data-i18n="home.projectsCount">03 proyectos</span>
       </div>
     </div>
 
@@ -475,6 +487,20 @@
         </div></div></div>
       </div>
 
+      <div class="px-item">
+        <a class="px-head" href="/vrtx">
+          <span class="px-no">03</span>
+          <span class="px-name">VRTX Legal</span>
+          <span class="px-arrow">→</span>
+        </a>
+        <div class="px-detail"><div><div class="px-detail-in">
+          <p class="px-desc" data-i18n="home.vrtxDesc">Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú especializada en M&amp;A, desarrollo inmobiliario e inversión extranjera.</p>
+          <span class="px-tags" data-i18n="home.vrtxTags">Identidad de marca · Diseño · UX/UI · Desarrollo</span>
+          <a class="px-site" href="https://vrtxlegal.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.viewSite">Ver sitio</span> <span class="external-arrow" aria-hidden="true"></span></a>
+          <span class="px-year">2026</span>
+        </div></div></div>
+      </div>
+
     </div>
   </section>
 
@@ -488,7 +514,7 @@
       <div>
         <h3 class="about-hl rv" data-i18n-html="home.aboutHeadline">Dos hermanos,<br>un estudio<br>de diseño web.</h3>
         <div class="stats rv d1">
-          <div class="stat"><div class="stat-n" data-count="2">0</div><p class="stat-lbl" data-i18n="home.delivered">Proyectos entregados</p></div>
+          <div class="stat"><div class="stat-n" data-count="3">0</div><p class="stat-lbl" data-i18n="home.delivered">Proyectos entregados</p></div>
           <div class="stat"><div class="stat-n" data-count="3">0</div><p class="stat-lbl" data-i18n="home.experience">Años de experiencia</p></div>
           <div class="stat"><div class="stat-n" data-count="100">0</div><p class="stat-lbl" data-i18n="home.satisfaction">% satisfacción</p></div>
         </div>
@@ -655,6 +681,15 @@
      Without JS the form still submits natively with browser validation. */
   const form=document.getElementById('form');
   form.setAttribute('novalidate','');
+  const auditParams=new URLSearchParams(location.search);
+  const auditUrl=auditParams.get('auditUrl');
+  if(auditUrl){
+    const english=window.morfoI18n&&window.morfoI18n.language==='en';
+    document.getElementById('fp').value=english?'New website after audit':'Sitio nuevo después de auditoría';
+    document.getElementById('fm').value=english
+      ?`I completed the free audit for ${auditUrl} (score: ${auditParams.get('auditScore')||'N/A'}). I’d like to discuss a new website.`
+      :`Completé la auditoría gratis de ${auditUrl} (puntaje: ${auditParams.get('auditScore')||'N/D'}). Quiero conversar sobre un sitio nuevo.`;
+  }
   form.addEventListener('submit', async e=>{
     e.preventDefault();
     const btn=document.getElementById('btnSend'), txt=document.getElementById('btnText');

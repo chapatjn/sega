@@ -6,6 +6,8 @@ Sitio del estudio de diseño web **morfo** — dos hermanos, Costa Rica.
 - `index.html` — landing principal (hero, proyectos, nosotros, contacto)
 - `blue-zones/index.html` — proyecto Blue Zones Nicoya
 - `nantipa/index.html` — proyecto Nantipa
+- `auditoria-gratis/index.html` — auditoría web gratis (ES/EN)
+- `free-audit/index.html` — entrada en inglés a la auditoría
 - `404.html` — página de error
 
 ## Cómo verlo localmente
@@ -33,3 +35,11 @@ del `<form>` en `index.html`. Sin JavaScript el formulario también funciona
 - `assets/fonts/general-sans/` — General Sans (solo las variantes Variable y Regular que usa el sitio)
 - `assets/images/og/` — imágenes para redes sociales (1200×630)
 - `assets/images/projects/` — capturas de los proyectos
+
+## Auditoría web
+La ruta `/auditoria-gratis` usa funciones serverless de Vercel:
+
+- `POST /api/audit` ejecuta PageSpeed móvil/escritorio y comprobaciones técnicas.
+- `POST /api/lead` queda pendiente hasta seleccionar base de datos y proveedor de email.
+
+Copiá `.env.example` a `.env.local` para agregar una clave de PageSpeed con mayor cuota.
