@@ -101,6 +101,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/general-sans/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/general-sans/css/general-sans.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
   <noscript><style>
     .hero-title .word { transform:none !important; }
     .rv { opacity:1 !important; transform:none !important; }
@@ -373,7 +374,7 @@
       <div class="hero-foot">
         <div class="hero-tags">
           <span class="hero-tag" data-i18n="common.brandIdentity">Identidad de marca</span>
-          <span class="hero-tag" data-i18n="common.webDesign">Diseño Web</span>
+          <span class="hero-tag" data-i18n="common.webDesign">Diseño web</span>
           <span class="hero-tag">UX / UI</span>
           <span class="hero-tag" data-i18n="common.development">Desarrollo</span>
         </div>
@@ -402,7 +403,7 @@
         </div>
         <div class="meta-row">
           <p class="meta-key" data-i18n="common.services">Servicios</p>
-          <p class="meta-val"><span data-i18n="common.brandIdentity">Identidad de marca</span><br><span data-i18n="common.webDesign">Diseño Web</span><br>UX / UI<br><span data-i18n="common.frontend">Desarrollo Frontend</span></p>
+          <p class="meta-val"><span data-i18n="common.brandIdentity">Identidad de marca</span><br><span data-i18n="common.webDesign">Diseño web</span><br>UX / UI<br><span data-i18n="common.frontend">Desarrollo frontend</span></p>
         </div>
         <div class="meta-row">
           <p class="meta-key" data-i18n="common.website">Sitio</p>
@@ -433,15 +434,61 @@
   </a>
 
   <!-- FOOTER -->
-  <footer>
-    <span class="foot-logo" aria-hidden="true">morfo</span>
-    <ul class="foot-links">
-      <li><a href="https://www.instagram.com/morfo.web?utm_source=ig_web_button_share_sheet&amp;igsi=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-    </ul>
-    <p class="foot-copy">© <span data-current-year>2026</span> morfo. <span data-i18n="common.rights">Todos los derechos reservados.</span></p>
+  <!-- build:footer -->
+  <footer class="site-foot dark">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="/">morfo</a>
+        <address class="foot-meta">Estudio de diseño web<br>San José, Costa Rica</address>
+      </div>
+      <nav class="foot-cols" aria-label="Pie de página">
+        <div>
+          <p class="foot-h">Servicios</p>
+          <ul>
+            <li><a href="/servicios/diseno-web">Diseño web</a></li>
+            <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+            <li><a href="/servicios/seo-tecnico">SEO técnico</a></li>
+            <li><a href="/servicios/identidad-de-marca">Identidad de marca</a></li>
+            <li><a href="/diseno-web-para-hoteles">Diseño web para hoteles</a></li>
+            <li><a href="/diseno-web-para-abogados">Diseño web para abogados</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Proyectos</p>
+          <ul>
+            <li><a href="/nantipa">Nantipa</a></li>
+            <li><a href="/blue-zones">Blue Zones Nicoya</a></li>
+            <li><a href="/vrtx">VRTX Legal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Estudio</p>
+          <ul>
+            <li><a href="/servicios">Todos los servicios</a></li>
+            <li><a href="/proceso">Proceso</a></li>
+            <li><a href="/preguntas-frecuentes">Preguntas frecuentes</a></li>
+            <li><a href="/#about">Nosotros</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto</p>
+          <ul>
+            <li><a href="mailto:hola@morfo.dev">hola@morfo.dev</a></li>
+            <li><a href="https://wa.me/50660558813" target="_blank" rel="noopener noreferrer">WhatsApp +506 6055 8813</a></li>
+            <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-copy">© <span data-current-year>2026</span> morfo. Todos los derechos reservados.</p>
+      <p class="foot-copy">San José, Costa Rica</p>
+    </div>
   </footer>
+  <!-- /build:footer -->
 
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/js/site.js"></script>
   <script>
   document.documentElement.classList.add('js');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');

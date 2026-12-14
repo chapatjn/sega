@@ -90,7 +90,57 @@
           "Spanish",
           "English"
         ]
-      }
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diseño web a medida",
+            "url": "https://www.morfo.dev/servicios/diseno-web"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Rediseño web",
+            "url": "https://www.morfo.dev/servicios/rediseno-web"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "SEO técnico",
+            "url": "https://www.morfo.dev/servicios/seo-tecnico"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Identidad de marca",
+            "url": "https://www.morfo.dev/servicios/identidad-de-marca"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diseño web para hoteles",
+            "url": "https://www.morfo.dev/diseno-web-para-hoteles"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Diseño web para abogados",
+            "url": "https://www.morfo.dev/diseno-web-para-abogados"
+          }
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -130,6 +180,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/general-sans/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/general-sans/css/general-sans.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
   <noscript><style>
     #loader { display:none !important; }
     .hero-title .word { transform:none !important; }
@@ -338,8 +389,12 @@
     .stat-lbl { margin-top:8px; font-size:12px; color:rgba(244,243,239,.35); letter-spacing:.02em; }
     .services { margin-top:52px; list-style:none; border-top:1px solid rgba(244,243,239,.1); }
     .services li { display:flex; justify-content:space-between; align-items:center; padding:17px 0; border-bottom:1px solid rgba(244,243,239,.07); font-size:15.5px; transition:padding-left .3s; }
-    .services li:hover { padding-left:10px; }
-    .services li > span:last-child { font-size:11px; color:rgba(244,243,239,.22); }
+    .services li.lnk { padding:0; }
+    .services li a { display:flex; justify-content:space-between; align-items:center; width:100%; padding:17px 0; color:inherit; text-decoration:none; transition:padding-left .3s; }
+    .services li a:hover, .services li a:focus-visible { padding-left:10px; }
+    .services li a > span:last-child { font-size:11px; color:rgba(244,243,239,.5); }
+    .services li a:focus-visible { outline-color:var(--bg); }
+    .about-body .about-facts { color:rgba(244,243,239,.85); }
 
     /* ── CONTACT ─────────────────────────────────── */
     .contact-section { padding:120px 52px; }
@@ -451,6 +506,7 @@
     </a>
     <div class="nav-actions">
       <ul class="nav-links">
+        <li><a href="/servicios" data-i18n="nav.services">Servicios</a></li>
         <li><a href="#work" data-i18n="nav.projects">Proyectos</a></li>
         <li><a href="#about" data-i18n="nav.about">Nosotros</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
@@ -466,6 +522,7 @@
     </div>
   </nav>
   <ul class="nav-mobile" id="navMobile" aria-label="Menú de navegación" data-i18n-aria-label="nav.menuLabel">
+    <li><a href="/servicios" data-i18n="nav.services">Servicios</a></li>
     <li><a href="#work" data-i18n="nav.projects">Proyectos</a></li>
     <li><a href="#about" data-i18n="nav.about">Nosotros</a></li>
     <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
@@ -495,18 +552,18 @@
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span class="mq"><b data-i18n="common.webDesign">Diseño Web</b></span><span class="mq">·</span>
+      <span class="mq"><b data-i18n="common.webDesign">Diseño web</b></span><span class="mq">·</span>
       <span class="mq"><b>UX&thinsp;/&thinsp;UI</b></span><span class="mq">·</span>
-      <span class="mq"><b data-i18n="common.frontend">Desarrollo Frontend</b></span><span class="mq">·</span>
+      <span class="mq"><b data-i18n="common.frontend">Desarrollo frontend</b></span><span class="mq">·</span>
       <span class="mq"><b>SEO</b></span><span class="mq">·</span>
       <span class="mq"><b>Motion</b></span><span class="mq">·</span>
-      <span class="mq"><b data-i18n="common.digitalStrategy">Estrategia Digital</b></span><span class="mq">·</span>
-      <span class="mq"><b data-i18n="common.webDesign">Diseño Web</b></span><span class="mq">·</span>
+      <span class="mq"><b data-i18n="common.digitalStrategy">Estrategia digital</b></span><span class="mq">·</span>
+      <span class="mq"><b data-i18n="common.webDesign">Diseño web</b></span><span class="mq">·</span>
       <span class="mq"><b>UX&thinsp;/&thinsp;UI</b></span><span class="mq">·</span>
-      <span class="mq"><b data-i18n="common.frontend">Desarrollo Frontend</b></span><span class="mq">·</span>
+      <span class="mq"><b data-i18n="common.frontend">Desarrollo frontend</b></span><span class="mq">·</span>
       <span class="mq"><b>SEO</b></span><span class="mq">·</span>
       <span class="mq"><b>Motion</b></span><span class="mq">·</span>
-      <span class="mq"><b data-i18n="common.digitalStrategy">Estrategia Digital</b></span><span class="mq">·</span>
+      <span class="mq"><b data-i18n="common.digitalStrategy">Estrategia digital</b></span><span class="mq">·</span>
     </div>
   </div>
 
@@ -585,16 +642,18 @@
       </div>
       <div>
         <div class="about-body rv d2">
+          <p class="about-facts" data-i18n="home.aboutFacts">morfo es un estudio de diseño web en San José, Costa Rica, formado por los hermanos Joaquin y Sebastian Segares. Hacemos diseño web a medida, UX/UI, desarrollo frontend y SEO técnico para negocios de todo Costa Rica —hoteles, firmas profesionales y marcas— y trabajamos en español e inglés.</p>
           <p data-i18n="home.aboutP1">Somos morfo: dos hermanos haciendo sitios web desde Costa Rica. Tomamos pocos proyectos a la vez para meternos de lleno en cada uno.</p>
           <p data-i18n="home.aboutP2">Nos encargamos de todo — diseño, desarrollo y SEO. Nos importa que el sitio quede bien hecho y que de verdad le funcione al cliente, no solo que se vea lindo.</p>
         </div>
         <ul class="services rv d2">
-          <li><span data-i18n="common.webDesign">Diseño Web</span> <span>→</span></li>
-          <li>UX / UI <span>→</span></li>
-          <li><span data-i18n="common.frontend">Desarrollo Frontend</span> <span>→</span></li>
-          <li><span data-i18n="common.technicalSeo">SEO Técnico</span> <span>→</span></li>
-          <li><span data-i18n-html="common.motionAnimation">Motion &amp; Animación</span> <span>→</span></li>
-          <li><span data-i18n="common.digitalStrategy">Estrategia Digital</span> <span>→</span></li>
+          <li class="lnk"><a href="/servicios/diseno-web"><span data-i18n="common.webDesign">Diseño web</span> <span aria-hidden="true">→</span></a></li>
+          <li class="lnk"><a href="/servicios/rediseno-web"><span data-i18n="common.redesign">Rediseño web</span> <span aria-hidden="true">→</span></a></li>
+          <li class="lnk"><a href="/servicios/seo-tecnico"><span data-i18n="common.technicalSeo">SEO técnico</span> <span aria-hidden="true">→</span></a></li>
+          <li class="lnk"><a href="/servicios/identidad-de-marca"><span data-i18n="common.brandIdentity">Identidad de marca</span> <span aria-hidden="true">→</span></a></li>
+          <li>UX / UI</li>
+          <li><span data-i18n="common.frontend">Desarrollo frontend</span></li>
+          <li class="lnk"><a href="/servicios"><span data-i18n="home.allServices">Todos los servicios</span> <span aria-hidden="true">→</span></a></li>
         </ul>
       </div>
     </div>
@@ -627,15 +686,61 @@
   </section>
 
   <!-- FOOTER -->
-  <footer>
-    <span class="foot-logo" aria-hidden="true">morfo</span>
-    <ul class="foot-links">
-      <li><a href="https://www.instagram.com/morfo.web?utm_source=ig_web_button_share_sheet&amp;igsi=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-    </ul>
-    <p class="foot-copy">© <span data-current-year>2026</span> morfo. <span data-i18n="common.rights">Todos los derechos reservados.</span></p>
+  <!-- build:footer -->
+  <footer class="site-foot">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="/">morfo</a>
+        <address class="foot-meta">Estudio de diseño web<br>San José, Costa Rica</address>
+      </div>
+      <nav class="foot-cols" aria-label="Pie de página">
+        <div>
+          <p class="foot-h">Servicios</p>
+          <ul>
+            <li><a href="/servicios/diseno-web">Diseño web</a></li>
+            <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+            <li><a href="/servicios/seo-tecnico">SEO técnico</a></li>
+            <li><a href="/servicios/identidad-de-marca">Identidad de marca</a></li>
+            <li><a href="/diseno-web-para-hoteles">Diseño web para hoteles</a></li>
+            <li><a href="/diseno-web-para-abogados">Diseño web para abogados</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Proyectos</p>
+          <ul>
+            <li><a href="/nantipa">Nantipa</a></li>
+            <li><a href="/blue-zones">Blue Zones Nicoya</a></li>
+            <li><a href="/vrtx">VRTX Legal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Estudio</p>
+          <ul>
+            <li><a href="/servicios">Todos los servicios</a></li>
+            <li><a href="/proceso">Proceso</a></li>
+            <li><a href="/preguntas-frecuentes">Preguntas frecuentes</a></li>
+            <li><a href="/#about">Nosotros</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contacto</p>
+          <ul>
+            <li><a href="mailto:hola@morfo.dev">hola@morfo.dev</a></li>
+            <li><a href="https://wa.me/50660558813" target="_blank" rel="noopener noreferrer">WhatsApp +506 6055 8813</a></li>
+            <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-copy">© <span data-current-year>2026</span> morfo. Todos los derechos reservados.</p>
+      <p class="foot-copy">San José, Costa Rica</p>
+    </div>
   </footer>
+  <!-- /build:footer -->
 
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/js/site.js"></script>
   <script>
   document.documentElement.classList.add('js');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -669,7 +774,7 @@
     ring.style.left=rx+'px'; ring.style.top=ry+'px';
     requestAnimationFrame(tick);
   })();
-  document.querySelectorAll('a,button,.services li').forEach(el=>{
+  document.querySelectorAll('a,button').forEach(el=>{
     el.addEventListener('mouseenter',()=>document.body.classList.add('cg'));
     el.addEventListener('mouseleave',()=>document.body.classList.remove('cg'));
   });

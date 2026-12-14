@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import { copy } from './strings.mjs';
 import { SITE, pages } from './site.mjs';
 import { schemaFor } from './schema.mjs';
+import { shell, footer } from './template.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -140,11 +141,18 @@ function lastmod(file) {
   return new Date().toISOString().slice(0, 10);
 }
 
+const replaceFooter = (html, block) => {
+  const re = /<!-- build:footer -->[\s\S]*?<!-- \/build:footer -->|<footer[\s\S]*?<\/footer>/;
+  if (!re.test(html)) throw new Error('no footer to replace');
+  return html.replace(re, () => block);
+};
+
 function buildStatic(page, map) {
   let es = read(page.src);
   es = es.replace(/<html lang="[^"]*">/, '<html lang="es-CR">');
   es = replaceHead(es, headBlock(page, 'es', schemaFor(page, 'es')));
   es = replaceLangSwitch(es, langSwitch(page.es, page.en, 'es'));
+  es = replaceFooter(es, footer('es', page.footer || 'light'));
   write(page.src, es);
 
   let en = translate(es, copy.en, page.src);
@@ -152,8 +160,20 @@ function buildStatic(page, map) {
   en = replaceHead(en, headBlock(page, 'en', schemaFor(page, 'en')));
   en = rewriteLinks(en, map);
   en = replaceLangSwitch(en, langSwitch(page.es, page.en, 'en'));
+  en = replaceFooter(en, footer('en', page.footer || 'light'));
   write(fileFor(page.en), en);
   return [page.src, fileFor(page.en)];
+}
+
+function buildContent(page) {
+  const out = [];
+  for (const lang of ['es', 'en']) {
+    let html = shell({ page, lang, main: page.main(lang), langSwitch: langSwitch(page.es, page.en, lang) });
+    html = replaceHead(html, headBlock(page, lang, schemaFor(page, lang)));
+    write(fileFor(page[lang]), html);
+    out.push(fileFor(page[lang]));
+  }
+  return out;
 }
 
 function build404() {
@@ -177,7 +197,7 @@ ${urls.join('\n')}
 `;
 }
 
-export const builders = { static: buildStatic };
+export const builders = { static: buildStatic, content: buildContent };
 
 export function run() {
   const map = linkMap();

@@ -101,6 +101,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/general-sans/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/general-sans/css/general-sans.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
   <noscript><style>
     .rv { opacity:1 !important; transform:none !important; }
   </style></noscript>
@@ -427,15 +428,61 @@
   </a>
 
   <!-- FOOTER -->
-  <footer>
-    <span class="foot-logo" aria-hidden="true">morfo</span>
-    <ul class="foot-links">
-      <li><a href="https://www.instagram.com/morfo.web?utm_source=ig_web_button_share_sheet&amp;igsi=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-    </ul>
-    <p class="foot-copy">© <span data-current-year>2026</span> morfo. <span data-i18n="common.rights">All rights reserved.</span></p>
+  <!-- build:footer -->
+  <footer class="site-foot dark">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="/en">morfo</a>
+        <address class="foot-meta">Web design studio<br>San José, Costa Rica</address>
+      </div>
+      <nav class="foot-cols" aria-label="Footer">
+        <div>
+          <p class="foot-h">Services</p>
+          <ul>
+            <li><a href="/en/services/web-design">Web design</a></li>
+            <li><a href="/en/services/website-redesign">Website redesign</a></li>
+            <li><a href="/en/services/technical-seo">Technical SEO</a></li>
+            <li><a href="/en/services/brand-identity">Brand identity</a></li>
+            <li><a href="/en/hotel-web-design">Hotel web design</a></li>
+            <li><a href="/en/law-firm-web-design">Law firm web design</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Projects</p>
+          <ul>
+            <li><a href="/en/nantipa">Nantipa</a></li>
+            <li><a href="/en/blue-zones">Blue Zones Nicoya</a></li>
+            <li><a href="/en/vrtx">VRTX Legal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Studio</p>
+          <ul>
+            <li><a href="/en/services">All services</a></li>
+            <li><a href="/en/process">Process</a></li>
+            <li><a href="/en/faq">FAQ</a></li>
+            <li><a href="/en#about">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-h">Contact</p>
+          <ul>
+            <li><a href="mailto:hola@morfo.dev">hola@morfo.dev</a></li>
+            <li><a href="https://wa.me/50660558813" target="_blank" rel="noopener noreferrer">WhatsApp +506 6055 8813</a></li>
+            <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-copy">© <span data-current-year>2026</span> morfo. All rights reserved.</p>
+      <p class="foot-copy">San José, Costa Rica</p>
+    </div>
   </footer>
+  <!-- /build:footer -->
 
   <script src="/assets/i18n.js"></script>
+  <script src="/assets/js/site.js"></script>
   <script>
   document.documentElement.classList.add('js');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');

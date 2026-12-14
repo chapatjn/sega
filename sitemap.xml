@@ -56,4 +56,130 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/vrtx"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/vrtx"/>
   </url>
+  <url>
+    <loc>https://www.morfo.dev/servicios</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/services</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/servicios/diseno-web</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/diseno-web"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/web-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/diseno-web"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/services/web-design</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/diseno-web"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/web-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/diseno-web"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/servicios/rediseno-web</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/rediseno-web"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/website-redesign"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/rediseno-web"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/services/website-redesign</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/rediseno-web"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/website-redesign"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/rediseno-web"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/servicios/seo-tecnico</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/seo-tecnico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/technical-seo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/seo-tecnico"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/services/technical-seo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/seo-tecnico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/technical-seo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/seo-tecnico"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/servicios/identidad-de-marca</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/identidad-de-marca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/brand-identity"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/identidad-de-marca"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/services/brand-identity</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/servicios/identidad-de-marca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/services/brand-identity"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/servicios/identidad-de-marca"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/diseno-web-para-hoteles</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/diseno-web-para-hoteles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/hotel-web-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/diseno-web-para-hoteles"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/hotel-web-design</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/diseno-web-para-hoteles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/hotel-web-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/diseno-web-para-hoteles"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/diseno-web-para-abogados</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/diseno-web-para-abogados"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/law-firm-web-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/diseno-web-para-abogados"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/law-firm-web-design</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/diseno-web-para-abogados"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/law-firm-web-design"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/diseno-web-para-abogados"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/preguntas-frecuentes</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/preguntas-frecuentes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/preguntas-frecuentes"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/faq</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/preguntas-frecuentes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/preguntas-frecuentes"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/proceso</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/proceso"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/process"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/proceso"/>
+  </url>
+  <url>
+    <loc>https://www.morfo.dev/en/process</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/proceso"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/process"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.morfo.dev/proceso"/>
+  </url>
 </urlset>

@@ -1,6 +1,11 @@
 // Site facts + page registry for scripts/build.mjs.
 // Only facts confirmed by the founders go here — no invented values.
 
+import { hub, web, redesign, seo, brand } from './content/services.mjs';
+import { hotels, lawyers } from './content/industries.mjs';
+import { faq } from './content/faq.mjs';
+import { process } from './content/process.mjs';
+
 export const SITE = 'https://www.morfo.dev';
 
 export const ORG = {
@@ -33,7 +38,7 @@ export const pages = [
     }
   },
   {
-    id: 'blue', kind: 'static',
+    id: 'blue', kind: 'static', footer: 'dark',
     crumb: { es: 'Blue Zones Nicoya', en: 'Blue Zones Nicoya' },
     caseStudy: { name: 'Blue Zones Nicoya', client: 'Blue Zones Nicoya', clientUrl: 'https://bluenicoya.com/', year: '2026' }, src: 'blue-zones/index.html', es: '/blue-zones', en: '/en/blue-zones',
     og: '/assets/images/og/blue-zones-nicoya.jpg', type: 'article',
@@ -47,7 +52,7 @@ export const pages = [
     }
   },
   {
-    id: 'nantipa', kind: 'static',
+    id: 'nantipa', kind: 'static', footer: 'dark',
     crumb: { es: 'Nantipa', en: 'Nantipa' },
     caseStudy: { name: 'Nantipa', client: 'Nantipa', clientUrl: 'https://www.nantipa.com/', year: '2026' }, src: 'nantipa/index.html', es: '/nantipa', en: '/en/nantipa',
     og: '/assets/images/og/nantipa.jpg', type: 'article',
@@ -61,7 +66,7 @@ export const pages = [
     }
   },
   {
-    id: 'vrtx', kind: 'static',
+    id: 'vrtx', kind: 'static', footer: 'dark',
     crumb: { es: 'VRTX Legal', en: 'VRTX Legal' },
     caseStudy: { name: 'VRTX Legal', client: 'VRTX Legal', clientUrl: 'https://vrtxlegal.com/', year: '2026' }, src: 'vrtx/index.html', es: '/vrtx', en: '/en/vrtx',
     og: '/assets/images/og/vrtx-legal.jpg', type: 'article',
@@ -73,5 +78,6 @@ export const pages = [
       es: 'Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.',
       en: 'Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.'
     }
-  }
+  },
+  hub, web, redesign, seo, brand, hotels, lawyers, faq, process
 ];

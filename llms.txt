@@ -10,7 +10,7 @@
 - Idiomas: español e inglés (versión en inglés del sitio: https://www.morfo.dev/en)
 
 ## Servicios
-- [Diseño web a medida](https://www.morfo.dev/servicios/diseno-web): sitios diseñados y programados desde cero para cada negocio, sin plantillas, rápidos y pensados primero para el celular.
+- [Diseño web a medida](https://www.morfo.dev/servicios/diseno-web): sitios diseñados desde cero para cada negocio, sin plantillas, rápidos y pensados primero para el celular.
 - [Rediseño web](https://www.morfo.dev/servicios/rediseno-web): renovamos sitios que ya existen para que sean más claros, más rápidos y conviertan más visitas en clientes, como hicimos con Nantipa y Blue Zones Nicoya.
 - [SEO técnico](https://www.morfo.dev/servicios/seo-tecnico): estructura de URLs, metadatos, datos estructurados, velocidad y versiones por idioma para que Google entienda y muestre el sitio.
 - [Identidad de marca](https://www.morfo.dev/servicios/identidad-de-marca): logo, sistema visual, brandbook y papelería, diseñados junto con el sitio web, como hicimos con VRTX Legal.
