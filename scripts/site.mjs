@@ -29,12 +29,12 @@ export const pages = [
     id: 'home', kind: 'static', src: 'index.html', es: '/', en: '/en',
     og: '/assets/images/og/morfo.png', type: 'website',
     title: {
-      es: 'morfo — Diseño web con criterio',
-      en: 'morfo — Web design with purpose'
+      es: 'Diseño web en Costa Rica — Estudio en San José | morfo',
+      en: 'Web design in Costa Rica — Studio in San José | morfo'
     },
     desc: {
-      es: 'morfo es un estudio de diseño web con base en Costa Rica. Creamos sitios que posicionan, convierten y dejan huella — diseño, desarrollo y SEO.',
-      en: 'morfo is a web design studio based in Costa Rica. We create websites that position brands, convert visitors, and leave a lasting impression.'
+      es: 'Estudio de diseño web en San José, Costa Rica. Diseñamos sitios a medida, bilingües y con SEO técnico para hoteles, firmas y marcas de todo el país.',
+      en: 'Web design studio in San José, Costa Rica. We build custom, bilingual websites with technical SEO for hotels, firms and brands across the country.'
     }
   },
   {
