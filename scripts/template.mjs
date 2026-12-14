@@ -48,7 +48,7 @@ export function footer(lang, theme = 'light') {
         <a class="foot-logo" href="${home(lang, '')}">morfo</a>
         <address class="foot-meta">${t.tagline}<br>San José, Costa Rica</address>
       </div>
-      <nav class="foot-cols" aria-label="${t.footerNav}">
+      <div class="foot-cols" role="navigation" aria-label="${t.footerNav}">
         <div>
           <p class="foot-h">${t.services}</p>
           <ul>
@@ -85,7 +85,7 @@ export function footer(lang, theme = 'light') {
             ${li(ORG.instagram, 'Instagram', ext)}
           </ul>
         </div>
-      </nav>
+      </div>
     </div>
     <div class="foot-bottom">
       <p class="foot-copy">© <span data-current-year>2026</span> morfo. ${t.rights}</p>

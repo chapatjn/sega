@@ -12,8 +12,8 @@
     gtag('config', 'G-X02JHQ15D1');
   </script>
   <!-- build:head -->
-  <title>Blue Zones Nicoya — Web project by morfo</title>
-  <meta name="description" content="Website redesign for Blue Zones Nicoya featuring an immersive experience, interactive mapping, UX/UI, and frontend development.">
+  <title>Blue Zones Nicoya — Superfood brand website | morfo</title>
+  <meta name="description" content="Website redesign for Blue Zones Nicoya, a Costa Rican superfood brand from the Nicoya Peninsula, with interactive satellite mapping and a product catalog.">
   <link rel="canonical" href="https://www.morfo.dev/en/blue-zones">
   <link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/blue-zones">
   <link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/blue-zones">
@@ -23,14 +23,14 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_CR">
   <meta property="og:url" content="https://www.morfo.dev/en/blue-zones">
-  <meta property="og:title" content="Blue Zones Nicoya — Web project by morfo">
-  <meta property="og:description" content="Website redesign for Blue Zones Nicoya featuring an immersive experience, interactive mapping, UX/UI, and frontend development.">
+  <meta property="og:title" content="Blue Zones Nicoya — Superfood brand website | morfo">
+  <meta property="og:description" content="Website redesign for Blue Zones Nicoya, a Costa Rican superfood brand from the Nicoya Peninsula, with interactive satellite mapping and a product catalog.">
   <meta property="og:image" content="https://www.morfo.dev/assets/images/og/blue-zones-nicoya.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Blue Zones Nicoya — Web project by morfo">
-  <meta name="twitter:description" content="Website redesign for Blue Zones Nicoya featuring an immersive experience, interactive mapping, UX/UI, and frontend development.">
+  <meta name="twitter:title" content="Blue Zones Nicoya — Superfood brand website | morfo">
+  <meta name="twitter:description" content="Website redesign for Blue Zones Nicoya, a Costa Rican superfood brand from the Nicoya Peninsula, with interactive satellite mapping and a product catalog.">
   <meta name="twitter:image" content="https://www.morfo.dev/assets/images/og/blue-zones-nicoya.jpg">
   <script type="application/ld+json">
 {
@@ -40,8 +40,8 @@
       "@type": "WebPage",
       "@id": "https://www.morfo.dev/en/blue-zones#webpage",
       "url": "https://www.morfo.dev/en/blue-zones",
-      "name": "Blue Zones Nicoya — Web project by morfo",
-      "description": "Website redesign for Blue Zones Nicoya featuring an immersive experience, interactive mapping, UX/UI, and frontend development.",
+      "name": "Blue Zones Nicoya — Superfood brand website | morfo",
+      "description": "Website redesign for Blue Zones Nicoya, a Costa Rican superfood brand from the Nicoya Peninsula, with interactive satellite mapping and a product catalog.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.morfo.dev/#website"
@@ -72,8 +72,8 @@
       "@type": "CreativeWork",
       "@id": "https://www.morfo.dev/en/blue-zones#work",
       "name": "Blue Zones Nicoya",
-      "headline": "Blue Zones Nicoya — Web project by morfo",
-      "description": "Website redesign for Blue Zones Nicoya featuring an immersive experience, interactive mapping, UX/UI, and frontend development.",
+      "headline": "Blue Zones Nicoya — Superfood brand website | morfo",
+      "description": "Website redesign for Blue Zones Nicoya, a Costa Rican superfood brand from the Nicoya Peninsula, with interactive satellite mapping and a product catalog.",
       "url": "https://www.morfo.dev/en/blue-zones",
       "image": "https://www.morfo.dev/assets/images/og/blue-zones-nicoya.jpg",
       "inLanguage": "en",
@@ -236,6 +236,14 @@
       content:''; position:absolute; right:0; top:0; width:.44em; height:.44em;
       border-top:1px solid currentColor; border-right:1px solid currentColor;
     }
+
+    /* THE CASE */
+    .case-detail { padding-top:0; border-top:0; }
+    .case-cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:48px; border-top:1px solid var(--border, var(--border-d)); }
+    .case-cols .meta-row { border-bottom:0; padding-top:28px; }
+    .case-cols .meta-key { font-weight:400; }
+    .case-text { font-size:16px; line-height:1.65; }
+    @media (max-width:768px) { .case-cols { grid-template-columns:1fr; gap:0; } }
 
     /* CTA — visit live site */
     .cta {
@@ -408,6 +416,25 @@
     </div>
   </section>
 
+  <!-- THE CASE — challenge, what we did, stack -->
+  <section class="info case-detail">
+    <p class="info-label rv" data-i18n="case.label">The case</p>
+    <div class="case-cols rv d1">
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.problem">The challenge</h2>
+        <p class="case-text" data-i18n="blue.problem">Blue Zones Nicoya’s online presence didn’t live up to the brand or to the story of the Nicoya Peninsula, one of the world’s five blue zones.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.did">What we did</h2>
+        <p class="case-text" data-i18n="blue.did">We designed a cinematic experience with visual storytelling, interactive satellite mapping and a detailed product catalog, using a visual system of gold tones, night-time backgrounds and serif type.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.stack">Stack</h2>
+        <p class="case-text" data-i18n="blue.stack">Custom JavaScript, satellite maps with Mapbox and smooth scrolling with Lenis. Hosted on Vercel.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA — visit the live site -->
   <section class="cta rv">
     <p class="cta-label" data-i18n="common.liveSite">The live website</p>
@@ -436,7 +463,7 @@
         <a class="foot-logo" href="/en">morfo</a>
         <address class="foot-meta">Web design studio<br>San José, Costa Rica</address>
       </div>
-      <nav class="foot-cols" aria-label="Footer">
+      <div class="foot-cols" role="navigation" aria-label="Footer">
         <div>
           <p class="foot-h">Services</p>
           <ul>
@@ -473,7 +500,7 @@
             <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           </ul>
         </div>
-      </nav>
+      </div>
     </div>
     <div class="foot-bottom">
       <p class="foot-copy">© <span data-current-year>2026</span> morfo. All rights reserved.</p>

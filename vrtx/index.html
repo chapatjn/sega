@@ -12,8 +12,8 @@
     gtag('config', 'G-X02JHQ15D1');
   </script>
   <!-- build:head -->
-  <title>VRTX Legal — Proyecto web de portafolio por morfo</title>
-  <meta name="description" content="Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.">
+  <title>VRTX Legal — Diseño web para abogados en Escazú | morfo</title>
+  <meta name="description" content="Marca y sitio bilingüe para VRTX Legal, firma boutique de abogados en Escazú, Costa Rica, especializada en fusiones y adquisiciones e inversión extranjera.">
   <link rel="canonical" href="https://www.morfo.dev/vrtx">
   <link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/vrtx">
   <link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/vrtx">
@@ -23,14 +23,14 @@
   <meta property="og:locale" content="es_CR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://www.morfo.dev/vrtx">
-  <meta property="og:title" content="VRTX Legal — Proyecto web de portafolio por morfo">
-  <meta property="og:description" content="Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.">
+  <meta property="og:title" content="VRTX Legal — Diseño web para abogados en Escazú | morfo">
+  <meta property="og:description" content="Marca y sitio bilingüe para VRTX Legal, firma boutique de abogados en Escazú, Costa Rica, especializada en fusiones y adquisiciones e inversión extranjera.">
   <meta property="og:image" content="https://www.morfo.dev/assets/images/og/vrtx-legal.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VRTX Legal — Proyecto web de portafolio por morfo">
-  <meta name="twitter:description" content="Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.">
+  <meta name="twitter:title" content="VRTX Legal — Diseño web para abogados en Escazú | morfo">
+  <meta name="twitter:description" content="Marca y sitio bilingüe para VRTX Legal, firma boutique de abogados en Escazú, Costa Rica, especializada en fusiones y adquisiciones e inversión extranjera.">
   <meta name="twitter:image" content="https://www.morfo.dev/assets/images/og/vrtx-legal.jpg">
   <script type="application/ld+json">
 {
@@ -40,8 +40,8 @@
       "@type": "WebPage",
       "@id": "https://www.morfo.dev/vrtx#webpage",
       "url": "https://www.morfo.dev/vrtx",
-      "name": "VRTX Legal — Proyecto web de portafolio por morfo",
-      "description": "Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.",
+      "name": "VRTX Legal — Diseño web para abogados en Escazú | morfo",
+      "description": "Marca y sitio bilingüe para VRTX Legal, firma boutique de abogados en Escazú, Costa Rica, especializada en fusiones y adquisiciones e inversión extranjera.",
       "inLanguage": "es-CR",
       "isPartOf": {
         "@id": "https://www.morfo.dev/#website"
@@ -72,8 +72,8 @@
       "@type": "CreativeWork",
       "@id": "https://www.morfo.dev/vrtx#work",
       "name": "VRTX Legal",
-      "headline": "VRTX Legal — Proyecto web de portafolio por morfo",
-      "description": "Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.",
+      "headline": "VRTX Legal — Diseño web para abogados en Escazú | morfo",
+      "description": "Marca y sitio bilingüe para VRTX Legal, firma boutique de abogados en Escazú, Costa Rica, especializada en fusiones y adquisiciones e inversión extranjera.",
       "url": "https://www.morfo.dev/vrtx",
       "image": "https://www.morfo.dev/assets/images/og/vrtx-legal.jpg",
       "inLanguage": "es-CR",
@@ -236,6 +236,14 @@
       content:''; position:absolute; right:0; top:0; width:.44em; height:.44em;
       border-top:1px solid currentColor; border-right:1px solid currentColor;
     }
+
+    /* THE CASE */
+    .case-detail { padding-top:0; border-top:0; }
+    .case-cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:48px; border-top:1px solid var(--border, var(--border-d)); }
+    .case-cols .meta-row { border-bottom:0; padding-top:28px; }
+    .case-cols .meta-key { font-weight:400; }
+    .case-text { font-size:16px; line-height:1.65; }
+    @media (max-width:768px) { .case-cols { grid-template-columns:1fr; gap:0; } }
 
     /* CTA — visit live site */
     .cta {
@@ -413,6 +421,25 @@
     </div>
   </section>
 
+  <!-- THE CASE — challenge, what we did, stack -->
+  <section class="info case-detail">
+    <p class="info-label rv" data-i18n="case.label">El caso</p>
+    <div class="case-cols rv d1">
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.problem">El desafío</h2>
+        <p class="case-text" data-i18n="vrtx.problem">VRTX Legal necesitaba una marca y un sitio que transmitieran la solidez de una firma internacional con la cercanía de un despacho boutique.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.did">Lo que hicimos</h2>
+        <p class="case-text" data-i18n="vrtx.did">Creamos la marca desde cero —logo, brandbook y papelería— y un sitio bilingüe (ES/EN) con blog de Insights, secciones oscuras y claras, acento naranja y una “V” animada como firma visual.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.stack">Stack</h2>
+        <p class="case-text" data-i18n="vrtx.stack">Sitio construido y alojado en Framer.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA — visit the live site -->
   <section class="cta rv">
     <p class="cta-label" data-i18n="common.liveSite">El sitio en vivo</p>
@@ -441,7 +468,7 @@
         <a class="foot-logo" href="/">morfo</a>
         <address class="foot-meta">Estudio de diseño web<br>San José, Costa Rica</address>
       </div>
-      <nav class="foot-cols" aria-label="Pie de página">
+      <div class="foot-cols" role="navigation" aria-label="Pie de página">
         <div>
           <p class="foot-h">Servicios</p>
           <ul>
@@ -478,7 +505,7 @@
             <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           </ul>
         </div>
-      </nav>
+      </div>
     </div>
     <div class="foot-bottom">
       <p class="foot-copy">© <span data-current-year>2026</span> morfo. Todos los derechos reservados.</p>

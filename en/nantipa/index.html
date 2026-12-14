@@ -12,8 +12,8 @@
     gtag('config', 'G-X02JHQ15D1');
   </script>
   <!-- build:head -->
-  <title>Nantipa Hotel — Web project by morfo</title>
-  <meta name="description" content="Website redesign for Nantipa, a boutique hotel in Santa Teresa, featuring UX/UI, frontend development, technical SEO, and an immersive experience.">
+  <title>Nantipa — Boutique hotel web design in Santa Teresa | morfo</title>
+  <meta name="description" content="Website redesign for Nantipa, a boutique hotel in Santa Teresa, Costa Rica: booking-focused structure, mobile-first design and technical SEO in three languages.">
   <link rel="canonical" href="https://www.morfo.dev/en/nantipa">
   <link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/nantipa">
   <link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/nantipa">
@@ -23,14 +23,14 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_CR">
   <meta property="og:url" content="https://www.morfo.dev/en/nantipa">
-  <meta property="og:title" content="Nantipa Hotel — Web project by morfo">
-  <meta property="og:description" content="Website redesign for Nantipa, a boutique hotel in Santa Teresa, featuring UX/UI, frontend development, technical SEO, and an immersive experience.">
+  <meta property="og:title" content="Nantipa — Boutique hotel web design in Santa Teresa | morfo">
+  <meta property="og:description" content="Website redesign for Nantipa, a boutique hotel in Santa Teresa, Costa Rica: booking-focused structure, mobile-first design and technical SEO in three languages.">
   <meta property="og:image" content="https://www.morfo.dev/assets/images/og/nantipa.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nantipa Hotel — Web project by morfo">
-  <meta name="twitter:description" content="Website redesign for Nantipa, a boutique hotel in Santa Teresa, featuring UX/UI, frontend development, technical SEO, and an immersive experience.">
+  <meta name="twitter:title" content="Nantipa — Boutique hotel web design in Santa Teresa | morfo">
+  <meta name="twitter:description" content="Website redesign for Nantipa, a boutique hotel in Santa Teresa, Costa Rica: booking-focused structure, mobile-first design and technical SEO in three languages.">
   <meta name="twitter:image" content="https://www.morfo.dev/assets/images/og/nantipa.jpg">
   <script type="application/ld+json">
 {
@@ -40,8 +40,8 @@
       "@type": "WebPage",
       "@id": "https://www.morfo.dev/en/nantipa#webpage",
       "url": "https://www.morfo.dev/en/nantipa",
-      "name": "Nantipa Hotel — Web project by morfo",
-      "description": "Website redesign for Nantipa, a boutique hotel in Santa Teresa, featuring UX/UI, frontend development, technical SEO, and an immersive experience.",
+      "name": "Nantipa — Boutique hotel web design in Santa Teresa | morfo",
+      "description": "Website redesign for Nantipa, a boutique hotel in Santa Teresa, Costa Rica: booking-focused structure, mobile-first design and technical SEO in three languages.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.morfo.dev/#website"
@@ -72,8 +72,8 @@
       "@type": "CreativeWork",
       "@id": "https://www.morfo.dev/en/nantipa#work",
       "name": "Nantipa",
-      "headline": "Nantipa Hotel — Web project by morfo",
-      "description": "Website redesign for Nantipa, a boutique hotel in Santa Teresa, featuring UX/UI, frontend development, technical SEO, and an immersive experience.",
+      "headline": "Nantipa — Boutique hotel web design in Santa Teresa | morfo",
+      "description": "Website redesign for Nantipa, a boutique hotel in Santa Teresa, Costa Rica: booking-focused structure, mobile-first design and technical SEO in three languages.",
       "url": "https://www.morfo.dev/en/nantipa",
       "image": "https://www.morfo.dev/assets/images/og/nantipa.jpg",
       "inLanguage": "en",
@@ -231,6 +231,14 @@
       content:''; position:absolute; right:0; top:0; width:.44em; height:.44em;
       border-top:1px solid currentColor; border-right:1px solid currentColor;
     }
+
+    /* THE CASE */
+    .case-detail { padding-top:0; border-top:0; }
+    .case-cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:48px; border-top:1px solid var(--border, var(--border-d)); }
+    .case-cols .meta-row { border-bottom:0; padding-top:28px; }
+    .case-cols .meta-key { font-weight:400; }
+    .case-text { font-size:16px; line-height:1.65; }
+    @media (max-width:768px) { .case-cols { grid-template-columns:1fr; gap:0; } }
 
     /* CTA — visit live site */
     .cta {
@@ -407,6 +415,25 @@
     </div>
   </section>
 
+  <!-- THE CASE — challenge, what we did, stack -->
+  <section class="info case-detail">
+    <p class="info-label rv" data-i18n="case.label">The case</p>
+    <div class="case-cols rv d1">
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.problem">The challenge</h2>
+        <p class="case-text" data-i18n="nantipa.problem">Nantipa needed its website to stop being just a showcase and become a real booking tool, without losing the hotel’s warm, organic feel.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.did">What we did</h2>
+        <p class="case-text" data-i18n="nantipa.did">We reorganized the information architecture to make booking easier, designed a mobile-first experience, built the site in Spanish, English and Portuguese, and applied technical SEO from the ground up.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.stack">Stack</h2>
+        <p class="case-text" data-i18n="nantipa.stack">Astro, Tailwind CSS, GSAP and Lenis. Hosted on Vercel.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA — visit the live site -->
   <section class="cta rv">
     <p class="cta-label" data-i18n="common.liveSite">The live website</p>
@@ -435,7 +462,7 @@
         <a class="foot-logo" href="/en">morfo</a>
         <address class="foot-meta">Web design studio<br>San José, Costa Rica</address>
       </div>
-      <nav class="foot-cols" aria-label="Footer">
+      <div class="foot-cols" role="navigation" aria-label="Footer">
         <div>
           <p class="foot-h">Services</p>
           <ul>
@@ -472,7 +499,7 @@
             <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           </ul>
         </div>
-      </nav>
+      </div>
     </div>
     <div class="foot-bottom">
       <p class="foot-copy">© <span data-current-year>2026</span> morfo. All rights reserved.</p>

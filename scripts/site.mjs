@@ -43,12 +43,12 @@ export const pages = [
     caseStudy: { name: 'Blue Zones Nicoya', client: 'Blue Zones Nicoya', clientUrl: 'https://bluenicoya.com/', year: '2026' }, src: 'blue-zones/index.html', es: '/blue-zones', en: '/en/blue-zones',
     og: '/assets/images/og/blue-zones-nicoya.jpg', type: 'article',
     title: {
-      es: 'Blue Zones Nicoya — Proyecto web de portafolio por morfo',
-      en: 'Blue Zones Nicoya — Web project by morfo'
+      es: 'Blue Zones Nicoya — Sitio web para marca de Nicoya | morfo',
+      en: 'Blue Zones Nicoya — Superfood brand website | morfo'
     },
     desc: {
-      es: 'Rediseño web para Blue Zones Nicoya, marca costarricense de superalimentos de la Península de Nicoya, con UX/UI y desarrollo frontend.',
-      en: 'Website redesign for Blue Zones Nicoya featuring an immersive experience, interactive mapping, UX/UI, and frontend development.'
+      es: 'Rediseño web de Blue Zones Nicoya, marca costarricense de superalimentos de la Península de Nicoya, con mapas satelitales interactivos y catálogo de productos.',
+      en: 'Website redesign for Blue Zones Nicoya, a Costa Rican superfood brand from the Nicoya Peninsula, with interactive satellite mapping and a product catalog.'
     }
   },
   {
@@ -57,12 +57,12 @@ export const pages = [
     caseStudy: { name: 'Nantipa', client: 'Nantipa', clientUrl: 'https://www.nantipa.com/', year: '2026' }, src: 'nantipa/index.html', es: '/nantipa', en: '/en/nantipa',
     og: '/assets/images/og/nantipa.jpg', type: 'article',
     title: {
-      es: 'Nantipa Hotel — Proyecto web de portafolio por morfo',
-      en: 'Nantipa Hotel — Web project by morfo'
+      es: 'Nantipa — Diseño web para hotel en Santa Teresa | morfo',
+      en: 'Nantipa — Boutique hotel web design in Santa Teresa | morfo'
     },
     desc: {
-      es: 'Rediseño web para Nantipa, hotel boutique en Santa Teresa, con UX/UI, desarrollo frontend, SEO técnico y una experiencia inmersiva.',
-      en: 'Website redesign for Nantipa, a boutique hotel in Santa Teresa, featuring UX/UI, frontend development, technical SEO, and an immersive experience.'
+      es: 'Rediseño web de Nantipa, hotel boutique en Santa Teresa, Puntarenas: arquitectura pensada para reservar, diseño mobile-first y SEO técnico en tres idiomas.',
+      en: 'Website redesign for Nantipa, a boutique hotel in Santa Teresa, Costa Rica: booking-focused structure, mobile-first design and technical SEO in three languages.'
     }
   },
   {
@@ -71,12 +71,12 @@ export const pages = [
     caseStudy: { name: 'VRTX Legal', client: 'VRTX Legal', clientUrl: 'https://vrtxlegal.com/', year: '2026' }, src: 'vrtx/index.html', es: '/vrtx', en: '/en/vrtx',
     og: '/assets/images/og/vrtx-legal.jpg', type: 'article',
     title: {
-      es: 'VRTX Legal — Proyecto web de portafolio por morfo',
-      en: 'VRTX Legal — Web project by morfo'
+      es: 'VRTX Legal — Diseño web para abogados en Escazú | morfo',
+      en: 'VRTX Legal — Law firm web design in Escazú | morfo'
     },
     desc: {
-      es: 'Identidad de marca y sitio web bilingüe para VRTX Legal, firma boutique de abogados en Escazú, con diseño UX/UI y desarrollo frontend.',
-      en: 'Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.'
+      es: 'Marca y sitio bilingüe para VRTX Legal, firma boutique de abogados en Escazú, Costa Rica, especializada en fusiones y adquisiciones e inversión extranjera.',
+      en: 'Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&A, real estate and foreign investment.'
     }
   },
   hub, web, redesign, seo, brand, hotels, lawyers, faq, process

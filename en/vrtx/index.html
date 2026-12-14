@@ -12,8 +12,8 @@
     gtag('config', 'G-X02JHQ15D1');
   </script>
   <!-- build:head -->
-  <title>VRTX Legal — Web project by morfo</title>
-  <meta name="description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.">
+  <title>VRTX Legal — Law firm web design in Escazú | morfo</title>
+  <meta name="description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&amp;A, real estate and foreign investment.">
   <link rel="canonical" href="https://www.morfo.dev/en/vrtx">
   <link rel="alternate" hreflang="es-CR" href="https://www.morfo.dev/vrtx">
   <link rel="alternate" hreflang="en" href="https://www.morfo.dev/en/vrtx">
@@ -23,14 +23,14 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_CR">
   <meta property="og:url" content="https://www.morfo.dev/en/vrtx">
-  <meta property="og:title" content="VRTX Legal — Web project by morfo">
-  <meta property="og:description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.">
+  <meta property="og:title" content="VRTX Legal — Law firm web design in Escazú | morfo">
+  <meta property="og:description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&amp;A, real estate and foreign investment.">
   <meta property="og:image" content="https://www.morfo.dev/assets/images/og/vrtx-legal.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VRTX Legal — Web project by morfo">
-  <meta name="twitter:description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.">
+  <meta name="twitter:title" content="VRTX Legal — Law firm web design in Escazú | morfo">
+  <meta name="twitter:description" content="Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&amp;A, real estate and foreign investment.">
   <meta name="twitter:image" content="https://www.morfo.dev/assets/images/og/vrtx-legal.jpg">
   <script type="application/ld+json">
 {
@@ -40,8 +40,8 @@
       "@type": "WebPage",
       "@id": "https://www.morfo.dev/en/vrtx#webpage",
       "url": "https://www.morfo.dev/en/vrtx",
-      "name": "VRTX Legal — Web project by morfo",
-      "description": "Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.",
+      "name": "VRTX Legal — Law firm web design in Escazú | morfo",
+      "description": "Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&A, real estate and foreign investment.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.morfo.dev/#website"
@@ -72,8 +72,8 @@
       "@type": "CreativeWork",
       "@id": "https://www.morfo.dev/en/vrtx#work",
       "name": "VRTX Legal",
-      "headline": "VRTX Legal — Web project by morfo",
-      "description": "Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, with UX/UI design and frontend development.",
+      "headline": "VRTX Legal — Law firm web design in Escazú | morfo",
+      "description": "Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&A, real estate and foreign investment.",
       "url": "https://www.morfo.dev/en/vrtx",
       "image": "https://www.morfo.dev/assets/images/og/vrtx-legal.jpg",
       "inLanguage": "en",
@@ -236,6 +236,14 @@
       content:''; position:absolute; right:0; top:0; width:.44em; height:.44em;
       border-top:1px solid currentColor; border-right:1px solid currentColor;
     }
+
+    /* THE CASE */
+    .case-detail { padding-top:0; border-top:0; }
+    .case-cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:48px; border-top:1px solid var(--border, var(--border-d)); }
+    .case-cols .meta-row { border-bottom:0; padding-top:28px; }
+    .case-cols .meta-key { font-weight:400; }
+    .case-text { font-size:16px; line-height:1.65; }
+    @media (max-width:768px) { .case-cols { grid-template-columns:1fr; gap:0; } }
 
     /* CTA — visit live site */
     .cta {
@@ -413,6 +421,25 @@
     </div>
   </section>
 
+  <!-- THE CASE — challenge, what we did, stack -->
+  <section class="info case-detail">
+    <p class="info-label rv" data-i18n="case.label">The case</p>
+    <div class="case-cols rv d1">
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.problem">The challenge</h2>
+        <p class="case-text" data-i18n="vrtx.problem">VRTX Legal needed a brand and a website that conveyed the strength of an international firm with the closeness of a boutique practice.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.did">What we did</h2>
+        <p class="case-text" data-i18n="vrtx.did">We created the brand from scratch — logo, brandbook and stationery — and a bilingual (ES/EN) website with an Insights blog, dark and light sections, an orange accent and an animated “V” as its visual signature.</p>
+      </div>
+      <div class="meta-row">
+        <h2 class="meta-key" data-i18n="case.stack">Stack</h2>
+        <p class="case-text" data-i18n="vrtx.stack">Site built and hosted on Framer.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA — visit the live site -->
   <section class="cta rv">
     <p class="cta-label" data-i18n="common.liveSite">The live website</p>
@@ -441,7 +468,7 @@
         <a class="foot-logo" href="/en">morfo</a>
         <address class="foot-meta">Web design studio<br>San José, Costa Rica</address>
       </div>
-      <nav class="foot-cols" aria-label="Footer">
+      <div class="foot-cols" role="navigation" aria-label="Footer">
         <div>
           <p class="foot-h">Services</p>
           <ul>
@@ -478,7 +505,7 @@
             <li><a href="https://www.instagram.com/morfo.web/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           </ul>
         </div>
-      </nav>
+      </div>
     </div>
     <div class="foot-bottom">
       <p class="foot-copy">© <span data-current-year>2026</span> morfo. All rights reserved.</p>
