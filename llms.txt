@@ -1,0 +1,29 @@
+# morfo
+
+> Estudio de diseño web en San José, Costa Rica. Dos hermanos, Joaquin y Sebastian Segares, que diseñan y desarrollan sitios web a medida para negocios en Costa Rica: diseño web, UX/UI, desarrollo frontend y SEO técnico. Atendemos en español e inglés.
+
+- Sitio: https://www.morfo.dev
+- Email: hola@morfo.dev
+- WhatsApp: +506 6055 8813 (https://wa.me/50660558813)
+- Instagram: https://www.instagram.com/morfo.web/
+- Zona: todo Costa Rica (remoto), base en San José
+- Idiomas: español e inglés (versión en inglés del sitio: https://www.morfo.dev/en)
+
+## Servicios
+- [Diseño web a medida](https://www.morfo.dev/servicios/diseno-web): sitios diseñados y programados desde cero para cada negocio, sin plantillas, rápidos y pensados primero para el celular.
+- [Rediseño web](https://www.morfo.dev/servicios/rediseno-web): renovamos sitios que ya existen para que sean más claros, más rápidos y conviertan más visitas en clientes, como hicimos con Nantipa y Blue Zones Nicoya.
+- [SEO técnico](https://www.morfo.dev/servicios/seo-tecnico): estructura de URLs, metadatos, datos estructurados, velocidad y versiones por idioma para que Google entienda y muestre el sitio.
+- [Identidad de marca](https://www.morfo.dev/servicios/identidad-de-marca): logo, sistema visual, brandbook y papelería, diseñados junto con el sitio web, como hicimos con VRTX Legal.
+
+## Por industria
+- [Diseño web para hoteles](https://www.morfo.dev/diseno-web-para-hoteles): sitios para hoteles boutique y alojamientos en zonas de playa de Costa Rica, bilingües y enfocados en reservas directas.
+- [Diseño web para abogados](https://www.morfo.dev/diseno-web-para-abogados): sitios bilingües para firmas de abogados y despachos boutique en Costa Rica.
+
+## Proyectos
+- [Nantipa](https://www.morfo.dev/nantipa): rediseño web para hotel boutique en Santa Teresa
+- [Blue Zones Nicoya](https://www.morfo.dev/blue-zones): rediseño web para marca de superalimentos de Nicoya
+- [VRTX Legal](https://www.morfo.dev/vrtx): identidad de marca y sitio bilingüe para firma de abogados en Escazú
+
+## Preguntas frecuentes
+- [FAQ](https://www.morfo.dev/preguntas-frecuentes)
+- [Proceso de trabajo](https://www.morfo.dev/proceso)
