@@ -4,6 +4,11 @@
 // element with the strings below.
 export const copy = {
   "es": {
+    "a11y.skip": "Saltar al contenido",
+    "home.heroCta": "Cotizá tu proyecto",
+    "case.hireTitle": "¿Querés un sitio así para tu negocio?",
+    "case.hireSub": "Contanos qué necesitás y te respondemos con una propuesta. Por el formulario, por correo o por WhatsApp.",
+    "case.hireForm": "Cotizá tu proyecto",
     "img.s1": "Página de inicio del sitio de Nantipa, hotel boutique en Santa Teresa, con la selección de habitaciones",
     "img.s4": "Página de Numu Wellness Center en el sitio de Nantipa, con tratamientos y clases de yoga",
     "img.s2": "Página del Ninta Beachfront Bungalow en el sitio de Nantipa, con galería, amenidades y vista 360°",
@@ -113,6 +118,11 @@ export const copy = {
     "404.homeLabel": "morfo — inicio"
   },
   "en": {
+    "a11y.skip": "Skip to content",
+    "home.heroCta": "Get a quote",
+    "case.hireTitle": "Want a site like this for your business?",
+    "case.hireSub": "Tell us what you need and we’ll reply with a proposal. Through the form, by email or on WhatsApp.",
+    "case.hireForm": "Get a quote",
     "img.s1": "Homepage of the Nantipa website, a boutique hotel in Santa Teresa, with its room selection",
     "img.s4": "Numu Wellness Center page on the Nantipa website, with treatments and yoga classes",
     "img.s2": "Ninta Beachfront Bungalow page on the Nantipa website, with gallery, amenities and a 360° view",

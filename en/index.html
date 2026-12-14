@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js')</script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-X02JHQ15D1"></script>
   <script>
@@ -190,7 +191,7 @@
     :root {
       --bg: #F4F3EF;
       --fg: #0C0C0C;
-      --muted: #8A8A8A;
+      --muted: #6B6B67;
       --border: #DDDBD5;
       --dark: #0E0E0C;
       --font: 'GeneralSans-Variable', 'GeneralSans-Regular', sans-serif;
@@ -235,7 +236,7 @@
       transition:opacity .7s ease,visibility .7s ease;
       /* failsafe: if the script never runs (error, blocker), the loader
          still gets out of the way instead of covering the site forever */
-      animation:loaderFailsafe .6s ease 4s forwards;
+      animation:loaderFailsafe .4s ease 1.4s forwards;
     }
     #loader.out { opacity:0; visibility:hidden; pointer-events:none; }
     @keyframes loaderFailsafe { to { opacity:0; visibility:hidden; } }
@@ -264,7 +265,7 @@
       font-family:var(--font); font-size:22px; font-weight:500; line-height:1; letter-spacing:-.04em;
     }
     .nav-links { display:flex; gap:36px; list-style:none; }
-    .nav-links a { font-size:14px; letter-spacing:.02em; color:var(--fg); text-decoration:none; position:relative; }
+    .nav-links a { display:inline-block; padding:13px 0; margin:-13px 0; font-size:14px; letter-spacing:.02em; color:var(--fg); text-decoration:none; position:relative; }
     .nav-links a::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:var(--fg); transition:width .3s; }
     .nav-links a:hover::after { width:100%; }
     .nav-actions { display:flex; align-items:center; gap:32px; }
@@ -308,8 +309,17 @@
     .hero-title .word  { display:inline-block; transform:translateY(108%); transition:transform .95s cubic-bezier(.16,1,.3,1); }
     .hero-title .word.up { transform:translateY(0); }
     .hero-foot { margin-top:56px; display:flex; justify-content:space-between; align-items:flex-end; gap:32px; }
-    .hero-desc { max-width:380px; font-size:15.5px; line-height:1.65; color:var(--muted); }
-    .hero-scroll { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); display:flex; align-items:center; gap:12px; flex-shrink:0; }
+    /* the hero text sits in a mix-blend-mode:difference layer: translucent white renders
+       dark grey on cream and light grey on the dark blobs, readable on both */
+    .hero-desc { max-width:380px; font-size:15.5px; line-height:1.65; color:rgba(255,255,255,.74); }
+    .hero-cta {
+      margin-top:28px; display:inline-flex; align-items:center; gap:14px; min-height:48px; padding:16px 32px;
+      background:#fff; color:#000; text-decoration:none;
+      font-size:13px; font-weight:500; letter-spacing:.06em; text-transform:uppercase; transition:background .3s;
+    }
+    .hero-cta:hover { background:#d8d8d8; }
+    .hero-cta:focus-visible { outline:2px solid #fff; outline-offset:4px; }
+    .hero-scroll { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.6); display:flex; align-items:center; gap:12px; flex-shrink:0; }
     .scroll-line { width:32px; height:1px; background:var(--muted); animation:blink 2.2s ease-in-out infinite; }
     @keyframes blink { 0%,100%{ opacity:.3; } 50%{ opacity:1; } }
 
@@ -358,9 +368,12 @@
     .px-item:focus-within .px-detail { grid-template-rows:1fr; opacity:1; }
     .px-detail > div { overflow:hidden; }
     .px-detail-in { padding-top:24px; display:flex; flex-wrap:wrap; align-items:baseline; gap:14px 32px; max-width:760px; }
+    .px-thumb { flex:0 0 220px; display:block; aspect-ratio:16/10; overflow:hidden; border-radius:8px; border:1px solid rgba(244,243,239,.08); }
+    .px-thumb img { width:100%; height:100%; object-fit:cover; object-position:top; display:block; }
+    .px-detail-in { max-width:1000px !important; }
     .px-desc { flex:1 1 420px; font-size:clamp(14px,1.3vw,16.5px); line-height:1.6; color:rgba(244,243,239,.55); }
     .px-tags { font-size:12px; letter-spacing:.04em; color:rgba(244,243,239,.4); }
-    .px-site { display:inline-flex; align-items:center; gap:.45em; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold,#C09840); text-decoration:none; }
+    .px-site { padding:14px 0; margin:-14px 0; display:inline-flex; align-items:center; gap:.45em; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold,#C09840); text-decoration:none; }
     .external-arrow {
       display:inline-block; width:.7em; height:.7em; position:relative; flex:0 0 auto;
     }
@@ -440,10 +453,10 @@
     .foot-copy { font-size:13px; color:var(--muted); }
 
     /* ── REVEAL ──────────────────────────────────── */
-    .rv { opacity:0; transform:translateY(32px); transition:opacity .85s ease,transform .85s cubic-bezier(.16,1,.3,1); }
-    .rv.in { opacity:1; transform:translateY(0); }
-    .rv.d1 { transition-delay:.12s; }
-    .rv.d2 { transition-delay:.24s; }
+    .js .rv { opacity:0; transform:translateY(16px); transition:opacity .4s ease,transform .4s cubic-bezier(.16,1,.3,1); }
+    .js .rv.in { opacity:1; transform:none; }
+    .js .rv.d1 { transition-delay:.06s; }
+    .js .rv.d2 { transition-delay:.12s; }
 
     @keyframes fadeUp { from{ opacity:0; transform:translateY(12px); } to{ opacity:1; transform:translateY(0); } }
 
@@ -482,6 +495,7 @@
       .about,.contact-section { padding:80px 24px; }
       .about-grid { grid-template-columns:1fr; gap:48px; } .stats { grid-template-columns:1fr 1fr; }
       .contact-grid { grid-template-columns:1fr; gap:56px; margin-top:52px; }
+      .px-thumb { flex:1 1 100%; max-width:420px; }
       footer { flex-direction:column; text-align:center; gap:20px; }
     }
     @media (hover:none) {
@@ -492,6 +506,7 @@
   </style>
 </head>
 <body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
   <!-- LOADER -->
   <div id="loader">
@@ -531,6 +546,7 @@
     <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
   </ul>
 
+  <main id="main">
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="metaball-wrap" id="metaballWrap">
@@ -543,8 +559,11 @@
 <div class="hero-content">
       <h1 class="hero-title" data-i18n-html="home.heroTitle"><span class="line"><span class="word">Web&nbsp;design</span></span><span class="line"><span class="word">with&nbsp;purpose.</span></span></h1>
       <div class="hero-foot">
+        <div class="hero-main">
         <p class="hero-desc" data-i18n="home.heroDesc">We are morfo, a web design studio based in Costa Rica. We create websites that position brands, convert visitors, and leave a lasting impression.</p>
-        <div class="hero-scroll"><div class="scroll-line"></div>Scroll</div>
+        <a class="hero-cta" href="#contact"><span data-i18n="home.heroCta">Get a quote</span><span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-scroll" aria-hidden="true"><div class="scroll-line"></div>Scroll</div>
       </div>
     </div>
   </section>
@@ -587,9 +606,10 @@
           <span class="px-arrow">→</span>
         </a>
         <div class="px-detail"><div><div class="px-detail-in">
+          <picture class="px-thumb"><source type="image/avif" srcset="/assets/images/projects/blue-zones/screens/bz1-600.avif"><source type="image/webp" srcset="/assets/images/projects/blue-zones/screens/bz1-600.webp"><img src="/assets/images/projects/blue-zones/screens/bz1.jpg" width="600" height="415" alt="" loading="lazy" decoding="async"></picture>
           <p class="px-desc" data-i18n="home.blueDesc">A complete redesign of the Blue Zones Nicoya website — superfoods from the Nicoya Peninsula, positioning the brand as an ambassador for one of the world’s five blue zones.</p>
           <span class="px-tags" data-i18n="home.blueTags">Design · UX/UI · Development</span>
-          <a class="px-site" href="https://bluenicoya.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.viewSite">View site</span> <span class="external-arrow" aria-hidden="true"></span></a>
+          <a class="px-site" href="https://bluenicoya.com/" target="_blank" rel="noopener noreferrer" data-client-site="Blue Zones Nicoya"><span data-i18n="home.viewSite">View site</span> <span class="external-arrow" aria-hidden="true"></span></a>
           <span class="px-year">2026</span>
         </div></div></div>
       </div>
@@ -601,9 +621,10 @@
           <span class="px-arrow">→</span>
         </a>
         <div class="px-detail"><div><div class="px-detail-in">
+          <picture class="px-thumb"><source type="image/avif" srcset="/assets/images/projects/nantipa/screens/s1-400.avif"><source type="image/webp" srcset="/assets/images/projects/nantipa/screens/s1-400.webp"><img src="/assets/images/projects/nantipa/screens/s1.jpg" width="400" height="847" alt="" loading="lazy" decoding="async"></picture>
           <p class="px-desc" data-i18n="home.nantipaDesc">A complete redesign of Nantipa’s website, a boutique hotel in Santa Teresa — more intuitive, immersive, and optimized to turn visitors into guests, with technical SEO built in from the start.</p>
           <span class="px-tags" data-i18n="home.nantipaTags">Design · UX/UI · Development · SEO</span>
-          <a class="px-site" href="https://www.nantipa.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.viewSite">View site</span> <span class="external-arrow" aria-hidden="true"></span></a>
+          <a class="px-site" href="https://www.nantipa.com/" target="_blank" rel="noopener noreferrer" data-client-site="Nantipa"><span data-i18n="home.viewSite">View site</span> <span class="external-arrow" aria-hidden="true"></span></a>
           <span class="px-year">2026</span>
         </div></div></div>
       </div>
@@ -615,9 +636,10 @@
           <span class="px-arrow">→</span>
         </a>
         <div class="px-detail"><div><div class="px-detail-in">
+          <picture class="px-thumb"><source type="image/avif" srcset="/assets/images/projects/vrtx/screens/v1-600.avif"><source type="image/webp" srcset="/assets/images/projects/vrtx/screens/v1-600.webp"><img src="/assets/images/projects/vrtx/screens/v1.jpg" width="600" height="379" alt="" loading="lazy" decoding="async"></picture>
           <p class="px-desc" data-i18n="home.vrtxDesc">Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú focused on M&amp;A, real estate development, and foreign investment.</p>
           <span class="px-tags" data-i18n="home.vrtxTags">Brand identity · Design · UX/UI · Development</span>
-          <a class="px-site" href="https://vrtxlegal.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.viewSite">View site</span> <span class="external-arrow" aria-hidden="true"></span></a>
+          <a class="px-site" href="https://vrtxlegal.com/" target="_blank" rel="noopener noreferrer" data-client-site="VRTX Legal"><span data-i18n="home.viewSite">View site</span> <span class="external-arrow" aria-hidden="true"></span></a>
           <span class="px-year">2026</span>
         </div></div></div>
       </div>
@@ -634,19 +656,19 @@
     <div class="about-grid">
       <div>
         <h3 class="about-hl rv" data-i18n-html="home.aboutHeadline">Two brothers,<br>one web design<br>studio.</h3>
-        <div class="stats rv d1">
+        <div class="stats">
           <div class="stat"><div class="stat-n" data-count="3">3</div><p class="stat-lbl" data-i18n="home.delivered">Projects delivered</p></div>
           <div class="stat"><div class="stat-n" data-count="3">3</div><p class="stat-lbl" data-i18n="home.experience">Years of experience</p></div>
           <div class="stat"><div class="stat-n" data-count="2">2</div><p class="stat-lbl" data-i18n="home.languages">Languages: Spanish and English</p></div>
         </div>
       </div>
       <div>
-        <div class="about-body rv d2">
+        <div class="about-body">
           <p class="about-facts" data-i18n="home.aboutFacts">morfo is a web design studio in San José, Costa Rica, run by brothers Joaquin and Sebastian Segares. We do custom web design, UX/UI, frontend development and technical SEO for businesses across Costa Rica — hotels, professional firms and brands — and we work in Spanish and English.</p>
           <p data-i18n="home.aboutP1">We are morfo: two brothers building websites from Costa Rica. We take on a small number of projects at a time so we can fully immerse ourselves in each one.</p>
           <p data-i18n="home.aboutP2">We handle everything — design, development, and SEO. We care about building each site properly and making it genuinely useful for the client, not just making it look good.</p>
         </div>
-        <ul class="services rv d2">
+        <ul class="services">
           <li class="lnk"><a href="/en/services/web-design"><span data-i18n="common.webDesign">Web Design</span> <span aria-hidden="true">→</span></a></li>
           <li class="lnk"><a href="/en/services/website-redesign"><span data-i18n="common.redesign">Website redesign</span> <span aria-hidden="true">→</span></a></li>
           <li class="lnk"><a href="/en/services/technical-seo"><span data-i18n="common.technicalSeo">Technical SEO</span> <span aria-hidden="true">→</span></a></li>
@@ -666,7 +688,7 @@
       <span class="sec-label" data-i18n="home.available">Available for new projects</span>
     </div>
     <div class="contact-grid">
-      <div class="rv">
+      <div>
         <h3 class="contact-hl" data-i18n="home.contactHeadline">Have a project in mind?</h3>
         <p class="contact-sub" data-i18n="home.contactSub">We love hearing new ideas. Whether it’s a website, a redesign, or something you’re not quite sure how to describe yet — get in touch.</p>
         <div class="contact-links">
@@ -674,7 +696,7 @@
           <a href="https://wa.me/50660558813" class="contact-mail" target="_blank" rel="noopener noreferrer">WhatsApp +506 6055 8813</a>
         </div>
       </div>
-      <form class="form rv d2" id="form" method="POST" action="https://formspree.io/f/xlgyqeal">
+      <form class="form" id="form" method="POST" action="https://formspree.io/f/xlgyqeal">
         <input type="hidden" name="_subject" value="Nuevo mensaje desde morfo.dev">
         <div class="fg"><input type="text" id="fn" name="nombre" placeholder=" " autocomplete="name" required><label for="fn" data-i18n="home.name">Name</label></div>
         <div class="fg"><input type="email" id="fe" name="_replyto" placeholder=" " autocomplete="email" required><label for="fe" data-i18n="home.email">Email address</label></div>
@@ -689,6 +711,8 @@
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <!-- build:footer -->
   <footer class="site-foot">
     <div class="foot-top">
@@ -752,35 +776,18 @@
     el.textContent=new Date().getFullYear();
   });
 
-  /* LOADER — waits for the fonts (capped at 1.2s), not the full page load */
+  /* LOADER — out as soon as the (preloaded) font is ready, capped at 500ms */
   const fontsReady=Promise.race([
     'fonts' in document ? document.fonts.ready : Promise.resolve(),
-    new Promise(r=>setTimeout(r,1200))
+    new Promise(r=>setTimeout(r,500))
   ]);
   fontsReady.then(()=>setTimeout(()=>{
     document.getElementById('loader').classList.add('out');
     document.querySelectorAll('.hero-title .word').forEach((w,i)=>
-      setTimeout(()=>w.classList.add('up'), i*130 + 80));
-  },400));
+      reducedMotion.matches ? w.classList.add('up') : setTimeout(()=>w.classList.add('up'), i*130 + 60));
+  },120));
 
-  /* CURSOR (shown after the first real mouse move) */
-  const cur=document.getElementById('cur'), ring=document.getElementById('cur-ring');
-  let mx=0,my=0,rx=0,ry=0;
-  document.addEventListener('mousemove',e=>{ mx=e.clientX; my=e.clientY; cur.style.left=mx+'px'; cur.style.top=my+'px'; });
-  document.addEventListener('mousemove',e=>{
-    rx=e.clientX; ry=e.clientY;
-    document.documentElement.classList.add('cursor-on');
-  },{once:true});
-  (function tick(){
-    const f=reducedMotion.matches?1:.1;
-    rx+=(mx-rx)*f; ry+=(my-ry)*f;
-    ring.style.left=rx+'px'; ring.style.top=ry+'px';
-    requestAnimationFrame(tick);
-  })();
-  document.querySelectorAll('a,button').forEach(el=>{
-    el.addEventListener('mouseenter',()=>document.body.classList.add('cg'));
-    el.addEventListener('mouseleave',()=>document.body.classList.remove('cg'));
-  });
+  /* custom cursor: assets/js/site.js */
 
   /* NAV + PROGRESS */
   const nav=document.getElementById('nav'), prog=document.getElementById('progress');
@@ -811,7 +818,7 @@
 
     function place(t){
       const W=innerWidth,H=innerHeight;
-      const cx=W*.5,cy=H*.42;
+      const cx=W*.5,cy=H*.36;
       cfg.forEach(b=>{
         const rx=b.r*W,ry=rx*.6;
         const x=cx+Math.cos(t*b.spd+b.phase)*rx;
@@ -820,19 +827,26 @@
         b.el.style.transform=`translate(${x-s/2}px,${y-s/2}px)`;
       });
     }
-    /* respect prefers-reduced-motion: draw one static composition, no orbit */
+    /* respect prefers-reduced-motion: draw one static composition, no orbit.
+       The loop only runs while the hero is on screen and the tab is visible. */
+    let heroOn=true, running=false;
+    const shouldRun=()=>heroOn && !document.hidden && !reducedMotion.matches;
     function tick(ts){
       place(ts*.001);
-      if(!reducedMotion.matches) requestAnimationFrame(tick);
+      if(shouldRun()) requestAnimationFrame(tick); else running=false;
     }
-    requestAnimationFrame(tick);
-    reducedMotion.addEventListener?.('change',m=>{ if(!m.matches) requestAnimationFrame(tick); });
+    function start(){ if(!running && shouldRun()){ running=true; requestAnimationFrame(tick); } }
+    requestAnimationFrame(ts=>place(ts*.001));
+    start();
+    new IntersectionObserver(es=>{ heroOn=es[0].isIntersecting; start(); }).observe(document.getElementById('hero'));
+    document.addEventListener('visibilitychange',start);
+    reducedMotion.addEventListener?.('change',start);
   })();
 
   /* SCROLL REVEAL */
   const io=new IntersectionObserver(entries=>{
-    entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
-  },{threshold:.1});
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{rootMargin:'0px 0px 15% 0px'});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
   /* COUNTERS — the real number is in the HTML; this only replays it as a count-up */
@@ -886,6 +900,7 @@
     try {
       const res=await fetch(endpoint,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
       if(res.ok){
+        if(typeof gtag==='function') gtag('event','generate_lead',{method:'form'});
         txt.textContent=tr('form.sent'); status.textContent=tr('form.thanks'); btn.classList.add('sent'); form.reset();
         setTimeout(()=>{ txt.textContent=tr('home.send'); btn.classList.remove('sent'); btn.disabled=false; },4000);
       } else {

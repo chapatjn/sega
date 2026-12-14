@@ -1,5 +1,6 @@
-/* Shared behaviour for every page: footer year, analytics events for contact
-   and client-site clicks. On content pages (body.pg) also nav + menu + cursor. */
+/* Shared behaviour for every page: footer year, GA4 events (contact_email,
+   contact_whatsapp, client_site_click), custom cursor on fine pointers.
+   On content pages (body.pg) also the nav + mobile menu. */
 (function () {
   var doc = document.documentElement;
   doc.classList.add('js');
@@ -17,8 +18,8 @@
     else if (a.hasAttribute('data-client-site')) track('client_site_click', { link_url: href, client: a.getAttribute('data-client-site') });
   });
 
-  if (!document.body.classList.contains('pg')) return;
-
+  /* content pages (body.pg): nav + mobile menu. Static pages keep their own. */
+  if (document.body.classList.contains('pg')) (function () {
   var nav = document.querySelector('nav.top');
   function onScroll() { nav && nav.classList.toggle('scrolled', window.scrollY > 40); }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -33,8 +34,9 @@
     document.querySelectorAll('.nav-mobile a').forEach(function (a) { a.addEventListener('click', close); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.body.classList.contains('menu-open')) { close(); burger.focus(); } });
   }
+  })();
 
-  /* custom cursor: only with a fine pointer; the ring loop runs only while the mouse moves */
+  /* custom cursor (every page): only with a fine pointer; the ring loop runs only while it is catching up */
   if (!window.matchMedia('(pointer: fine)').matches) return;
   var cur = document.getElementById('cur'), ring = document.getElementById('cur-ring');
   if (!cur || !ring) return;
