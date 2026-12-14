@@ -56,6 +56,9 @@
   </script>
   <link rel="preload" href="/assets/fonts/general-sans/fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/general-sans/css/general-sans.css">
+  <noscript><style>
+    .rv { opacity:1 !important; transform:none !important; }
+  </style></noscript>
   <style>
     :root {
       --bg: #F4F3EF;
@@ -428,7 +431,7 @@
     t.textContent='';
     [...txt].forEach(ch=>{
       const s=document.createElement('span');
-      s.className='char'; s.textContent=ch;
+      s.className='char'; s.textContent=ch; s.setAttribute('aria-hidden','true');
       t.appendChild(s);
     });
     const chars=t.querySelectorAll('.char');

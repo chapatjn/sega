@@ -64,6 +64,7 @@
   <noscript><style>
     #loader { display:none !important; }
     .hero-title .word { transform:none !important; }
+    .rv { opacity:1 !important; transform:none !important; }
   </style></noscript>
   <style>
     :root {
@@ -508,9 +509,9 @@
       <div>
         <h3 class="about-hl rv" data-i18n-html="home.aboutHeadline">Dos hermanos,<br>un estudio<br>de diseño web.</h3>
         <div class="stats rv d1">
-          <div class="stat"><div class="stat-n" data-count="3">0</div><p class="stat-lbl" data-i18n="home.delivered">Proyectos entregados</p></div>
-          <div class="stat"><div class="stat-n" data-count="3">0</div><p class="stat-lbl" data-i18n="home.experience">Años de experiencia</p></div>
-          <div class="stat"><div class="stat-n" data-count="100">0</div><p class="stat-lbl" data-i18n="home.satisfaction">% satisfacción</p></div>
+          <div class="stat"><div class="stat-n" data-count="3">3</div><p class="stat-lbl" data-i18n="home.delivered">Proyectos entregados</p></div>
+          <div class="stat"><div class="stat-n" data-count="3">3</div><p class="stat-lbl" data-i18n="home.experience">Años de experiencia</p></div>
+          <div class="stat"><div class="stat-n" data-count="2">2</div><p class="stat-lbl" data-i18n="home.languages">Idiomas: español e inglés</p></div>
         </div>
       </div>
       <div>
@@ -657,7 +658,7 @@
   },{threshold:.1});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
-  /* COUNTERS */
+  /* COUNTERS — the real number is in the HTML; this only replays it as a count-up */
   const cio=new IntersectionObserver(entries=>{
     entries.forEach(e=>{
       if(!e.isIntersecting) return; cio.unobserve(e.target);
