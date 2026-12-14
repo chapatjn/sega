@@ -15,6 +15,7 @@ import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { copy } from './strings.mjs';
 import { SITE, pages } from './site.mjs';
+import { schemaFor } from './schema.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -142,13 +143,13 @@ function lastmod(file) {
 function buildStatic(page, map) {
   let es = read(page.src);
   es = es.replace(/<html lang="[^"]*">/, '<html lang="es-CR">');
-  es = replaceHead(es, headBlock(page, 'es', page.ld ? page.ld('es') : ''));
+  es = replaceHead(es, headBlock(page, 'es', schemaFor(page, 'es')));
   es = replaceLangSwitch(es, langSwitch(page.es, page.en, 'es'));
   write(page.src, es);
 
   let en = translate(es, copy.en, page.src);
   en = en.replace(/<html lang="[^"]*">/, '<html lang="en">');
-  en = replaceHead(en, headBlock(page, 'en', page.ld ? page.ld('en') : ''));
+  en = replaceHead(en, headBlock(page, 'en', schemaFor(page, 'en')));
   en = rewriteLinks(en, map);
   en = replaceLangSwitch(en, langSwitch(page.es, page.en, 'en'));
   write(fileFor(page.en), en);

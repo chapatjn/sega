@@ -33,7 +33,9 @@ export const pages = [
     }
   },
   {
-    id: 'blue', kind: 'static', src: 'blue-zones/index.html', es: '/blue-zones', en: '/en/blue-zones',
+    id: 'blue', kind: 'static',
+    crumb: { es: 'Blue Zones Nicoya', en: 'Blue Zones Nicoya' },
+    caseStudy: { name: 'Blue Zones Nicoya', client: 'Blue Zones Nicoya', clientUrl: 'https://bluenicoya.com/', year: '2026' }, src: 'blue-zones/index.html', es: '/blue-zones', en: '/en/blue-zones',
     og: '/assets/images/og/blue-zones-nicoya.jpg', type: 'article',
     title: {
       es: 'Blue Zones Nicoya — Proyecto web de portafolio por morfo',
@@ -45,7 +47,9 @@ export const pages = [
     }
   },
   {
-    id: 'nantipa', kind: 'static', src: 'nantipa/index.html', es: '/nantipa', en: '/en/nantipa',
+    id: 'nantipa', kind: 'static',
+    crumb: { es: 'Nantipa', en: 'Nantipa' },
+    caseStudy: { name: 'Nantipa', client: 'Nantipa', clientUrl: 'https://www.nantipa.com/', year: '2026' }, src: 'nantipa/index.html', es: '/nantipa', en: '/en/nantipa',
     og: '/assets/images/og/nantipa.jpg', type: 'article',
     title: {
       es: 'Nantipa Hotel — Proyecto web de portafolio por morfo',
@@ -57,7 +61,9 @@ export const pages = [
     }
   },
   {
-    id: 'vrtx', kind: 'static', src: 'vrtx/index.html', es: '/vrtx', en: '/en/vrtx',
+    id: 'vrtx', kind: 'static',
+    crumb: { es: 'VRTX Legal', en: 'VRTX Legal' },
+    caseStudy: { name: 'VRTX Legal', client: 'VRTX Legal', clientUrl: 'https://vrtxlegal.com/', year: '2026' }, src: 'vrtx/index.html', es: '/vrtx', en: '/en/vrtx',
     og: '/assets/images/og/vrtx-legal.jpg', type: 'article',
     title: {
       es: 'VRTX Legal — Proyecto web de portafolio por morfo',
