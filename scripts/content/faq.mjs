@@ -8,7 +8,7 @@ function items(lang) {
   const short = (s) => `<p class="short">${s}</p>`;
   return es ? [
     { q: '¿Cuánto cuesta una página web en Costa Rica?',
-      a: short('Depende del alcance, por eso no publicamos un precio fijo: cotizamos cada proyecto después de una conversación corta.') +
+      a: short('Nuestros sitios web empiezan desde US$500. El precio final depende del alcance, y lo cotizamos después de una conversación corta.') +
         `<p>Lo que más influye es la cantidad de páginas, los idiomas, las funciones especiales (blog, catálogo, mapas, formularios) y si también necesitás identidad de marca. Con esa información te mandamos una propuesta por escrito con un precio cerrado, sin sorpresas.</p>` },
     { q: '¿Cuánto tarda en estar listo un sitio web?',
       a: short('Depende del tamaño del proyecto; en la propuesta te damos un calendario con fechas para cada etapa.') +
@@ -45,7 +45,7 @@ function items(lang) {
         `<p>Contanos brevemente qué hace tu negocio y qué necesitás; te respondemos para coordinar una conversación.</p>` }
   ] : [
     { q: 'How much does a website cost in Costa Rica?',
-      a: short('It depends on scope, which is why we don’t publish a flat price: we quote each project after a short conversation.') +
+      a: short('Our websites start at US$500. The final price depends on scope, and we quote it after a short conversation.') +
         `<p>The biggest factors are the number of pages, languages, special features (blog, catalog, maps, forms) and whether you also need a brand identity. With that information we send you a written proposal with a fixed price, no surprises.</p>` },
     { q: 'How long does a website take?',
       a: short('It depends on the size of the project; the proposal includes a timeline with dates for each stage.') +

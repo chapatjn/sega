@@ -128,8 +128,8 @@ export const web = {
         <p class="short">Porque la mayoría de la gente va a conocer tu negocio desde el teléfono, y Google evalúa tu sitio a partir de su versión móvil.</p>
         <p>Por eso diseñamos primero para pantallas pequeñas: textos que se leen sin hacer zoom, botones fáciles de tocar, imágenes livianas y la información importante arriba. Después adaptamos el diseño a pantallas grandes. En Nantipa, la experiencia mobile-first fue parte central del rediseño.</p>`),
       qa(5, '¿Cuánto cuesta y cuánto tarda un sitio a medida?', `
-        <p class="short">Depende del alcance: cantidad de páginas, idiomas y funciones. Después de una primera conversación te mandamos una propuesta con precio y calendario definidos.</p>
-        <p>No publicamos un precio fijo porque un sitio de una página y uno bilingüe con catálogo no se parecen en nada. La forma de pago es 50 % al empezar y 50 % al lanzar. Más detalles en <a href="${L('faq', lang)}">preguntas frecuentes</a>.</p>`),
+        <p class="short">Los sitios empiezan desde US$500; el precio final depende de la cantidad de páginas, idiomas y funciones. Después de una primera conversación te mandamos una propuesta con precio y calendario definidos.</p>
+        <p>No hay un precio único porque un sitio de una página y uno bilingüe con catálogo no se parecen en nada. La forma de pago es 50 % al empezar y 50 % al lanzar. Más detalles en <a href="${L('faq', lang)}">preguntas frecuentes</a>.</p>`),
       qa(6, '¿Qué pasa después del lanzamiento?', `
         <p class="short">El sitio, el dominio y las cuentas quedan a tu nombre, y vos elegís cómo mantenerlo.</p>
         <p>Podés tener un plan mensual en el que nosotros nos encargamos de los cambios, pagar por cada cambio cuando lo necesitás, o hacer los cambios vos mismo. Escribinos por ${waLink(lang)} o a ${mailLink} si querés hablar de tu proyecto.</p>`)
@@ -156,8 +156,8 @@ export const web = {
         <p class="short">Because most people will first meet your business on their phone, and Google evaluates your site based on its mobile version.</p>
         <p>So we design for small screens first: text you can read without zooming, buttons that are easy to tap, light images and the important information at the top. Then we adapt the design to larger screens. At Nantipa, the mobile-first experience was central to the redesign.</p>`),
       qa(5, 'How much does a custom website cost, and how long does it take?', `
-        <p class="short">It depends on scope: number of pages, languages and features. After a first conversation we send you a proposal with a fixed price and timeline.</p>
-        <p>We don’t publish a flat price because a one-page site and a bilingual site with a catalog have little in common. Payment is 50% to start and 50% at launch. More details in the <a href="${L('faq', lang)}">FAQ</a>.</p>`),
+        <p class="short">Sites start at US$500; the final price depends on the number of pages, languages and features. After a first conversation we send you a proposal with a fixed price and timeline.</p>
+        <p>There’s no single price because a one-page site and a bilingual site with a catalog have little in common. Payment is 50% to start and 50% at launch. More details in the <a href="${L('faq', lang)}">FAQ</a>.</p>`),
       qa(6, 'What happens after launch?', `
         <p class="short">The site, the domain and the accounts are in your name, and you choose how to maintain it.</p>
         <p>You can have a monthly plan where we handle changes, pay per change when you need one, or make changes yourself. Message us on ${waLink(lang)} or at ${mailLink} to talk about your project.</p>`)

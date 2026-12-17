@@ -8,6 +8,7 @@
 - Instagram: https://www.instagram.com/morfo.web/
 - Zona: todo Costa Rica (remoto), base en San José
 - Idiomas: español e inglés (versión en inglés del sitio: https://www.morfo.dev/en)
+- Precio: sitios web desde US$500; cada proyecto se cotiza según el alcance
 
 ## Servicios
 - [Diseño web a medida](https://www.morfo.dev/servicios/diseno-web): sitios diseñados desde cero para cada negocio, sin plantillas, rápidos y pensados primero para el celular.
