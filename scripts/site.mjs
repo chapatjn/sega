@@ -54,7 +54,7 @@ export const pages = [
   {
     id: 'nantipa', kind: 'static', footer: 'dark',
     crumb: { es: 'Nantipa', en: 'Nantipa' },
-    caseStudy: { name: 'Nantipa', client: 'Nantipa', clientUrl: 'https://www.nantipa.com/', year: '2026' }, src: 'nantipa/index.html', es: '/nantipa', en: '/en/nantipa',
+    caseStudy: { name: 'Nantipa', client: 'Nantipa', clientUrl: 'https://nantipa.com/', year: '2026' }, src: 'nantipa/index.html', es: '/nantipa', en: '/en/nantipa',
     og: '/assets/images/og/nantipa.jpg', type: 'article',
     title: {
       es: 'Nantipa — Diseño web para hotel en Santa Teresa | morfo',

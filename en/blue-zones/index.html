@@ -245,6 +245,9 @@
     .case-cols .meta-row { border-bottom:0; padding-top:28px; }
     .case-cols .meta-key { font-weight:400; }
     .case-text { font-size:16px; line-height:1.65; }
+    .case-results { margin-top:28px; padding-top:28px; border-top:1px solid var(--border, var(--border-d)); border-bottom:0; }
+    .case-results .meta-key { font-weight:400; }
+    .case-results .case-text { max-width:760px; }
     @media (max-width:768px) { .case-cols { grid-template-columns:1fr; gap:0; } }
 
     /* CTA — visit live site */
@@ -437,6 +440,10 @@
         <h2 class="meta-key" data-i18n="case.stack">Stack</h2>
         <p class="case-text" data-i18n="blue.stack">Custom JavaScript, satellite maps with Mapbox and smooth scrolling with Lenis. Hosted on Vercel.</p>
       </div>
+    </div>
+    <div class="meta-row case-results">
+      <h2 class="meta-key" data-i18n="case.results">Results</h2>
+      <p class="case-text" data-i18n="blue.results">On Google, bluenicoya.com ranks second for the search “Nicoya blue zone coffee”, and Google’s AI answer cites the site as a source (English search from the US, December 17, 2026).</p>
     </div>
   </section>
 
