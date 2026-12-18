@@ -208,13 +208,13 @@ body[data-page="nantipa"] .hire { --hire-bg:#F4F3EF; --hire-fg:#0C0C0C; --hire-m
 
 /* ── REVIEW FORM (/resena, /en/review) ───────────── */
 .review-form { display:flex; flex-direction:column; max-width:640px; }
-.review-form .fg { position:relative; border-bottom:1px solid var(--border); margin-bottom:2px; }
-.review-form .fg label { position:absolute; top:18px; left:0; font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); pointer-events:none; transition:top .25s,font-size .25s,color .25s; }
+.review-form .fg { position:relative; border-bottom:1px solid var(--border); margin-bottom:2px; padding-top:16px; }
+.review-form .fg label { position:absolute; top:34px; left:0; font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); pointer-events:none; transition:top .25s,font-size .25s,color .25s; }
 .review-form .fg input,.review-form .fg textarea { width:100%; border:none; background:transparent; padding:18px 0 14px; font:inherit; font-size:16px; color:var(--fg); outline:none; }
-.review-form .fg:focus-within { border-bottom-color:var(--fg); }
-.review-form .fg input:focus-visible,.review-form .fg textarea:focus-visible { outline:2px solid var(--fg); outline-offset:2px; }
+.review-form .fg:focus-within { border-bottom-color:var(--fg); box-shadow:inset 0 -1px 0 var(--fg); }
+.review-form .fg input:focus-visible,.review-form .fg textarea:focus-visible { outline:none; }
 .review-form .fg textarea { min-height:160px; resize:vertical; }
-.review-form .fg input:focus~label,.review-form .fg input:not(:placeholder-shown)~label,.review-form .fg textarea:focus~label,.review-form .fg textarea:not(:placeholder-shown)~label { top:-6px; font-size:10px; color:var(--fg); }
+.review-form .fg input:focus~label,.review-form .fg input:not(:placeholder-shown)~label,.review-form .fg textarea:focus~label,.review-form .fg textarea:not(:placeholder-shown)~label { top:4px; font-size:10px; color:var(--fg); }
 .review-form .hp { position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
 .review-form .consent { display:flex; gap:12px; align-items:flex-start; margin-top:32px; font-size:15px; line-height:1.5; color:#3A3A37; cursor:pointer; }
 .review-form .consent input { width:18px; height:18px; margin-top:2px; flex-shrink:0; accent-color:var(--fg); }
