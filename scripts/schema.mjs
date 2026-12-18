@@ -1,5 +1,6 @@
 // JSON-LD for every page, emitted inside the managed <head> block.
-// Only confirmed facts: no foundingDate, no prices, no reviews (none were given).
+// Only confirmed facts: no foundingDate, no reviews (none were given).
+// Price: "desde US$500" was confirmed by the founders (Dec 17, 2026), same as the FAQ.
 
 import { SITE, ORG, pages } from './site.mjs';
 
@@ -27,6 +28,7 @@ export function organization(lang) {
     areaServed: { '@type': 'Country', name: 'Costa Rica' },
     founder: ORG.founders.map((name) => ({ '@type': 'Person', name })),
     knowsLanguage: ['es', 'en'],
+    priceRange: lang === 'es' ? 'Desde US$500' : 'From US$500',
     sameAs: [ORG.instagram],
     contactPoint: {
       '@type': 'ContactPoint',

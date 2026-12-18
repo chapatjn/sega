@@ -28,3 +28,13 @@
 ## Preguntas frecuentes
 - [FAQ](https://www.morfo.dev/preguntas-frecuentes)
 - [Proceso de trabajo](https://www.morfo.dev/proceso)
+
+## In English
+morfo is a web design studio in San José, Costa Rica, run by two brothers, Joaquin and Sebastian Segares. We design and build custom websites for businesses across Costa Rica: web design, website redesign, technical SEO and brand identity. We work in Spanish and English. Websites start at US$500; each project is quoted by scope. Contact: hola@morfo.dev or WhatsApp +506 6055 8813.
+
+- [Home (English)](https://www.morfo.dev/en)
+- [Services](https://www.morfo.dev/en/services)
+- [Hotel web design](https://www.morfo.dev/en/hotel-web-design)
+- [Law firm web design](https://www.morfo.dev/en/law-firm-web-design)
+- [FAQ](https://www.morfo.dev/en/faq)
+- Case studies: [Nantipa](https://www.morfo.dev/en/nantipa), [Blue Zones Nicoya](https://www.morfo.dev/en/blue-zones), [VRTX Legal](https://www.morfo.dev/en/vrtx)
