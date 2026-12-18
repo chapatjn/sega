@@ -181,7 +181,7 @@ export function shell({ page, lang, main, langSwitch }) {
       <p class="pg-lead">${page.lead[lang]}</p>
     </header>
 ${main}
-    ${cta(lang)}
+    ${page.noCta ? '' : cta(lang)}
   </main>
 
   ${footer(lang)}

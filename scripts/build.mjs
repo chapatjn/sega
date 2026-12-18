@@ -38,6 +38,7 @@ function headBlock(page, lang, extra = '') {
   const lines = [
     `<title>${esc(page.title[lang])}</title>`,
     `<meta name="description" content="${attr(page.desc[lang])}">`,
+    ...(page.noindex ? ['<meta name="robots" content="noindex">'] : []),
     `<link rel="canonical" href="${url}">`,
     `<link rel="alternate" hreflang="es-CR" href="${abs(page.es)}">`,
     `<link rel="alternate" hreflang="en" href="${abs(page.en)}">`,
@@ -251,7 +252,7 @@ export function run() {
     entries.push({ page, mod: lastmod(page.src || files[0]) });
   }
   build404();
-  write('sitemap.xml', sitemap(entries));
+  write('sitemap.xml', sitemap(entries.filter((e) => !e.page.noindex)));
   console.log(`built ${entries.length} pages × 2 languages + sitemap`);
 }
 

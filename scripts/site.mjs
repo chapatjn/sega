@@ -5,6 +5,7 @@ import { hub, web, redesign, seo, brand } from './content/services.mjs';
 import { hotels, lawyers } from './content/industries.mjs';
 import { faq } from './content/faq.mjs';
 import { process } from './content/process.mjs';
+import { review } from './content/review.mjs';
 
 export const SITE = 'https://www.morfo.dev';
 
@@ -79,5 +80,5 @@ export const pages = [
       en: 'Brand identity and a bilingual website for VRTX Legal, a boutique law firm in Escazú, Costa Rica, focused on M&A, real estate and foreign investment.'
     }
   },
-  hub, web, redesign, seo, brand, hotels, lawyers, faq, process
+  hub, web, redesign, seo, brand, hotels, lawyers, faq, process, review
 ];
