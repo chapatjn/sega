@@ -410,6 +410,17 @@
     .services li a:focus-visible { outline-color:var(--bg); }
     .about-body .about-facts { color:rgba(244,243,239,.85); }
 
+    /* ── REVIEWS ─────────────────────────────────── */
+    .reviews { padding:120px 52px 0; }
+    .reviews-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:48px; margin-top:56px; }
+    .review { display:flex; flex-direction:column; justify-content:space-between; gap:28px; padding-top:22px; border-top:1px solid var(--border); }
+    .review blockquote p { font-size:clamp(18px,1.6vw,22px); line-height:1.45; letter-spacing:-.01em; }
+    .review blockquote p::before { content:"\201C"; } .review blockquote p::after { content:"\201D"; }
+    .review figcaption { display:flex; flex-direction:column; gap:4px; font-size:14px; }
+    .review-name { font-weight:500; }
+    .review-meta { color:var(--muted); }
+    .review-meta a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+
     /* ── CONTACT ─────────────────────────────────── */
     .contact-section { padding:120px 52px; }
     .sec-head { display:flex; justify-content:space-between; align-items:baseline; border-top:1px solid var(--border); padding-top:22px; }
@@ -494,6 +505,7 @@
       .work-hd { padding:80px 24px 52px; }
       .px { padding:0 24px 80px; }
       .about,.contact-section { padding:80px 24px; }
+      .reviews { padding:80px 24px 0; } .reviews-grid { gap:36px; margin-top:40px; }
       .about-grid { grid-template-columns:1fr; gap:48px; } .stats { grid-template-columns:1fr 1fr; }
       .contact-grid { grid-template-columns:1fr; gap:56px; margin-top:52px; }
       .px-thumb { flex:1 1 100%; max-width:420px; }
@@ -681,6 +693,9 @@
       </div>
     </div>
   </section>
+
+  <!-- REVIEWS: filled from scripts/content/reviews.mjs by the build -->
+  <!-- build:reviews --><!-- /build:reviews -->
 
   <!-- CONTACT -->
   <section class="contact-section" id="contact">

@@ -17,6 +17,7 @@ import { copy } from './strings.mjs';
 import { SITE, pages } from './site.mjs';
 import { schemaFor } from './schema.mjs';
 import { shell, footer } from './template.mjs';
+import { reviews } from './content/reviews.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -147,12 +148,52 @@ const replaceFooter = (html, block) => {
   return html.replace(re, () => block);
 };
 
+
+// ── client reviews (home): rendered only when scripts/content/reviews.mjs has entries
+const REVIEW_UI = {
+  es: { title: 'Lo que dicen los clientes', label: 'Reseñas', project: 'Ver proyecto' },
+  en: { title: 'What clients say', label: 'Reviews', project: 'View project' }
+};
+const PROJECT_PATHS = { nantipa: { es: '/nantipa', en: '/en/nantipa' }, vrtx: { es: '/vrtx', en: '/en/vrtx' }, blue: { es: '/blue-zones', en: '/en/blue-zones' } };
+
+export function reviewsBlock(lang, list = reviews) {
+  if (!list.length) return '<!-- build:reviews --><!-- /build:reviews -->';
+  const t = REVIEW_UI[lang];
+  const items = list.map((r) => {
+    const quote = r.quote[lang] || r.quote[r.lang];
+    const quoteLang = r.quote[lang] ? '' : ` lang="${r.lang}"`;
+    const role = r.role ? `${esc(r.role[lang] || r.role.es)}, ` : '';
+    const proj = r.project && PROJECT_PATHS[r.project]
+      ? ` · <a href="${PROJECT_PATHS[r.project][lang]}">${t.project}</a>` : '';
+    return `
+      <figure class="review rv">
+        <blockquote${quoteLang}><p>${esc(quote)}</p></blockquote>
+        <figcaption><span class="review-name">${esc(r.name)}</span><span class="review-meta">${role}${esc(r.company)}${proj}</span></figcaption>
+      </figure>`;
+  }).join('');
+  return `<!-- build:reviews -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="sec-head rv">
+      <h2 class="sec-title" id="reviews-title">${t.title}</h2>
+      <span class="sec-label">${t.label}</span>
+    </div>
+    <div class="reviews-grid">${items}
+    </div>
+  </section>
+  <!-- /build:reviews -->`;
+}
+const replaceReviews = (html, lang) => {
+  const re = /<!-- build:reviews -->[\s\S]*?<!-- \/build:reviews -->/;
+  return re.test(html) ? html.replace(re, () => reviewsBlock(lang)) : html;
+};
+
 function buildStatic(page, map) {
   let es = read(page.src);
   es = es.replace(/<html lang="[^"]*">/, '<html lang="es-CR">');
   es = replaceHead(es, headBlock(page, 'es', schemaFor(page, 'es')));
   es = replaceLangSwitch(es, langSwitch(page.es, page.en, 'es'));
   es = replaceFooter(es, footer('es', page.footer || 'light'));
+  es = replaceReviews(es, 'es');
   write(page.src, es);
 
   let en = translate(es, copy.en, page.src);
@@ -161,6 +202,7 @@ function buildStatic(page, map) {
   en = rewriteLinks(en, map);
   en = replaceLangSwitch(en, langSwitch(page.es, page.en, 'en'));
   en = replaceFooter(en, footer('en', page.footer || 'light'));
+  en = replaceReviews(en, 'en');
   write(fileFor(page.en), en);
   return [page.src, fileFor(page.en)];
 }
