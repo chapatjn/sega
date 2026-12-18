@@ -125,6 +125,10 @@
         <div class="fg"><input type="text" id="rc" name="empresa" placeholder=" " autocomplete="organization" required><label for="rc">Company</label></div>
         <div class="fg"><input type="text" id="rr" name="cargo" placeholder=" " autocomplete="organization-title"><label for="rr">Role (optional)</label></div>
         <div class="fg"><input type="text" id="rp" name="proyecto" placeholder=" " autocomplete="off"><label for="rp">Which project did we work on? (optional)</label></div>
+        <fieldset class="stars">
+          <legend>Rating</legend>
+          <div class="stars-row"><input type="radio" id="rs5" name="calificacion" value="5" required><label for="rs5" title="5 out of 5 stars"><span class="sr-only">5 out of 5 stars</span><span aria-hidden="true">★</span></label><input type="radio" id="rs4" name="calificacion" value="4" required><label for="rs4" title="4 out of 5 stars"><span class="sr-only">4 out of 5 stars</span><span aria-hidden="true">★</span></label><input type="radio" id="rs3" name="calificacion" value="3" required><label for="rs3" title="3 out of 5 stars"><span class="sr-only">3 out of 5 stars</span><span aria-hidden="true">★</span></label><input type="radio" id="rs2" name="calificacion" value="2" required><label for="rs2" title="2 out of 5 stars"><span class="sr-only">2 out of 5 stars</span><span aria-hidden="true">★</span></label><input type="radio" id="rs1" name="calificacion" value="1" required><label for="rs1" title="1 out of 5 stars"><span class="sr-only">1 out of 5 stars</span><span aria-hidden="true">★</span></label></div>
+        </fieldset>
         <div class="fg"><textarea id="rm" name="resena" placeholder=" " required></textarea><label for="rm">Your review</label></div>
         <div class="fg"><input type="email" id="re" name="_replyto" placeholder=" " autocomplete="email"><label for="re">Email (optional, only if we have a question)</label></div>
         <label class="consent"><input type="checkbox" name="permiso_publicar" value="si" required> <span>You may publish this review with my name, role and company on morfo.dev.</span></label>

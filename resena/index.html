@@ -125,6 +125,10 @@
         <div class="fg"><input type="text" id="rc" name="empresa" placeholder=" " autocomplete="organization" required><label for="rc">Empresa</label></div>
         <div class="fg"><input type="text" id="rr" name="cargo" placeholder=" " autocomplete="organization-title"><label for="rr">Cargo (opcional)</label></div>
         <div class="fg"><input type="text" id="rp" name="proyecto" placeholder=" " autocomplete="off"><label for="rp">¿Qué proyecto hicimos juntos? (opcional)</label></div>
+        <fieldset class="stars">
+          <legend>Calificación</legend>
+          <div class="stars-row"><input type="radio" id="rs5" name="calificacion" value="5" required><label for="rs5" title="5 de 5 estrellas"><span class="sr-only">5 de 5 estrellas</span><span aria-hidden="true">★</span></label><input type="radio" id="rs4" name="calificacion" value="4" required><label for="rs4" title="4 de 5 estrellas"><span class="sr-only">4 de 5 estrellas</span><span aria-hidden="true">★</span></label><input type="radio" id="rs3" name="calificacion" value="3" required><label for="rs3" title="3 de 5 estrellas"><span class="sr-only">3 de 5 estrellas</span><span aria-hidden="true">★</span></label><input type="radio" id="rs2" name="calificacion" value="2" required><label for="rs2" title="2 de 5 estrellas"><span class="sr-only">2 de 5 estrellas</span><span aria-hidden="true">★</span></label><input type="radio" id="rs1" name="calificacion" value="1" required><label for="rs1" title="1 de 5 estrellas"><span class="sr-only">1 de 5 estrellas</span><span aria-hidden="true">★</span></label></div>
+        </fieldset>
         <div class="fg"><textarea id="rm" name="resena" placeholder=" " required></textarea><label for="rm">Tu reseña</label></div>
         <div class="fg"><input type="email" id="re" name="_replyto" placeholder=" " autocomplete="email"><label for="re">Correo (opcional, solo por si tenemos una pregunta)</label></div>
         <label class="consent"><input type="checkbox" name="permiso_publicar" value="si" required> <span>Pueden publicar esta reseña con mi nombre, cargo y empresa en morfo.dev.</span></label>

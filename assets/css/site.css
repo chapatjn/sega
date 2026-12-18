@@ -225,3 +225,12 @@ body[data-page="nantipa"] .hire { --hire-bg:#F4F3EF; --hire-fg:#0C0C0C; --hire-m
 .review-form .btn-send[disabled] { opacity:.6; }
 .review-form .form-status { margin-top:16px; font-size:15px; line-height:1.5; color:var(--fg); }
 .review-form .form-status:empty { display:none; }
+.review-form .stars { border:0; padding:0; margin:28px 0 8px; }
+.review-form .stars legend { font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+.review-form .stars-row { display:inline-flex; flex-direction:row-reverse; gap:4px; }
+.review-form .stars input { position:absolute; opacity:0; width:1px; height:1px; }
+.review-form .stars label { font-size:30px; line-height:1; color:var(--border); cursor:pointer; padding:4px 2px; transition:color .15s; }
+.review-form .stars input:checked ~ label,
+.review-form .stars label:hover, .review-form .stars label:hover ~ label { color:var(--fg); }
+.review-form .stars input:focus-visible + label { outline:2px solid var(--fg); outline-offset:2px; }
+.review-form .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }

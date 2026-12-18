@@ -10,6 +10,7 @@ const T = {
     subject: 'Nueva reseña desde morfo.dev',
     name: 'Nombre', company: 'Empresa', role: 'Cargo (opcional)',
     project: '¿Qué proyecto hicimos juntos? (opcional)',
+    rating: 'Calificación', star: (n) => `${n} de 5 estrellas`,
     review: 'Tu reseña', email: 'Correo (opcional, solo por si tenemos una pregunta)',
     consent: 'Pueden publicar esta reseña con mi nombre, cargo y empresa en morfo.dev.',
     send: 'Enviar reseña', sending: 'Enviando…',
@@ -20,6 +21,7 @@ const T = {
     subject: 'New review from morfo.dev',
     name: 'Name', company: 'Company', role: 'Role (optional)',
     project: 'Which project did we work on? (optional)',
+    rating: 'Rating', star: (n) => `${n} out of 5 stars`,
     review: 'Your review', email: 'Email (optional, only if we have a question)',
     consent: 'You may publish this review with my name, role and company on morfo.dev.',
     send: 'Send review', sending: 'Sending…',
@@ -58,6 +60,10 @@ export const review = {
         ${fg('rc', 'empresa', t.company, { required: true, auto: 'organization' })}
         ${fg('rr', 'cargo', t.role, { auto: 'organization-title' })}
         ${fg('rp', 'proyecto', t.project)}
+        <fieldset class="stars">
+          <legend>${t.rating}</legend>
+          <div class="stars-row">${[5, 4, 3, 2, 1].map((n) => `<input type="radio" id="rs${n}" name="calificacion" value="${n}" required><label for="rs${n}" title="${t.star(n)}"><span class="sr-only">${t.star(n)}</span><span aria-hidden="true">★</span></label>`).join('')}</div>
+        </fieldset>
         ${fg('rm', 'resena', t.review, { required: true, area: true })}
         ${fg('re', '_replyto', t.email, { type: 'email', auto: 'email' })}
         <label class="consent"><input type="checkbox" name="permiso_publicar" value="si" required> <span>${t.consent}</span></label>
